@@ -15,11 +15,11 @@ function PastPapers() {
         <SectionCard to="/mis/past-papers/mcq" title="MCQ">
           Multiple choice questions with answers.
         </SectionCard>
-        <SectionCard title="Case study" status="Coming soon">
-          Questions based on a business case.
+        <SectionCard to="/mis/past-papers/case-study" title="Case study">
+          Business cases with model answers and main exam areas.
         </SectionCard>
-        <SectionCard title="Essay" status="Coming soon">
-          Structured and essay questions.
+        <SectionCard to="/mis/past-papers/essay" title="Essay">
+          Essay questions with model answers and main exam areas.
         </SectionCard>
       </div>
     </>

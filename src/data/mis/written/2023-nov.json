@@ -1,0 +1,743 @@
+{
+  "case": [
+    {
+      "label": "Question 01",
+      "marks": 20,
+      "title": "Groupon",
+      "text": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "term": "Business",
+              "text": "A daily deals website that sells discount vouchers for local and national businesses, usually 50 to 90 percent off. It keeps about half of what the customer pays."
+            },
+            {
+              "term": "Group condition",
+              "text": "A daily deal only becomes active when enough people sign up, which lowers the risk for the merchant."
+            },
+            {
+              "term": "Personal deals",
+              "text": "Offers depend on details such as location, age and gender. Users can share deals by e-mail and on social networks."
+            },
+            {
+              "term": "Groupon Now!",
+              "text": "A mobile service. Users enter their location, choose a type of deal, buy it, and show the voucher on their phone or on paper. Most deals last a few hours and are limited in number."
+            },
+            {
+              "term": "Merchants",
+              "text": "They can start offers for the times when they have few customers."
+            },
+            {
+              "term": "Growth",
+              "text": "Revenue reached $500 million within three years, and it operates in over 48 countries."
+            },
+            {
+              "term": "Difficulties",
+              "text": "Costs are high, partly because a sales team phones merchants. Customers and merchants often do not come back."
+            },
+            {
+              "term": "Competition",
+              "text": "Amazon, Google and Facebook compete in deals. Its newer businesses, selling goods and mobile payments, face Amazon and PayPal."
+            },
+            {
+              "term": "Results",
+              "text": "In 2016 revenue stayed at about $3.1 billion with a $183 million loss. The share price fell from $30 to $5 in about five years."
+            }
+          ]
+        }
+      ],
+      "source": null,
+      "parts": [
+        {
+          "part": "a",
+          "marks": 8,
+          "topic": "E-commerce features",
+          "lessons": [
+            {
+              "lesson": 5,
+              "slides": "5–13, 42, 43"
+            }
+          ],
+          "question": [
+            "What features of contemporary e-commerce does Groupon Now! utilize?"
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "Groupon Now! uses the unique features of e-commerce technology as follows."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Ubiquity",
+                  "text": "Customers can find and buy deals anytime and anywhere on a mobile site or app. This is mobile commerce."
+                },
+                {
+                  "term": "Personalization/customization",
+                  "text": "Deals match the user’s location and the type of deal they choose."
+                },
+                {
+                  "term": "Interactivity",
+                  "text": "The user enters a location, chooses a deal type and gets results that adjust to those choices."
+                },
+                {
+                  "term": "Information density",
+                  "text": "Users get current, detailed information about prices, time limits and quantities. Merchants can offer different prices at different times."
+                },
+                {
+                  "term": "Social technology",
+                  "text": "Subscribers can share deals with friends by e-mail and on their social networks."
+                },
+                {
+                  "term": "Global reach",
+                  "text": "Groupon offers deals in over 48 countries through the same technology."
+                },
+                {
+                  "term": "Universal standards",
+                  "text": "The service works on the web, iPhone and Android because they all use common Internet standards."
+                },
+                {
+                  "term": "Richness",
+                  "text": "Deals can be presented with text and images on the screen, and the voucher itself can be shown on a mobile device."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The most important ones for Groupon Now! are ubiquity, personalization and interactivity, because it is a location-based mobile service."
+            }
+          ]
+        },
+        {
+          "part": "b",
+          "marks": 7,
+          "topic": "E-commerce business and revenue models",
+          "lessons": [
+            {
+              "lesson": 5,
+              "slides": "12, 14, 21, 27, 43"
+            }
+          ],
+          "question": [
+            "What value does this service provide for subscribing merchants?",
+            "What value does it provide for customers?"
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "Value for merchants (3 marks)"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Fills quiet times",
+                  "text": "Merchants can launch deals when they are least busy, so empty seats and idle staff earn money."
+                },
+                {
+                  "term": "Targeted promotion",
+                  "text": "Deals reach people who are nearby and interested, which works like geo-advertising."
+                },
+                {
+                  "term": "Control and low risk",
+                  "text": "Deals last only a few hours and have a limited quantity, so merchants can control how much discount they give."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Value for customers (4 marks)"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Lower prices",
+                  "text": "They receive discounts on restaurants, movies and retail items."
+                },
+                {
+                  "term": "Convenience",
+                  "text": "They can find, buy and show a voucher on a phone, without printing it."
+                },
+                {
+                  "term": "Relevant offers",
+                  "text": "They see deals close to where they are, of the type they want."
+                },
+                {
+                  "term": "Lower search cost",
+                  "text": "Many local deals are in one place, so it takes less effort to find and try a new business."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": "c",
+          "marks": 5,
+          "topic": "Porter’s competitive forces",
+          "lessons": [
+            {
+              "lesson": 3,
+              "slides": "38–42, 47"
+            },
+            {
+              "lesson": 5,
+              "slides": "15"
+            }
+          ],
+          "question": [
+            "What are the reasons to failure in stocks for Groupon compared to other competitors?"
+          ],
+          "answer": [
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "High business costs",
+                  "text": "Groupon depends on a large sales force that calls merchants. This is expensive compared with competitors that use automated online systems."
+                },
+                {
+                  "term": "No customer or merchant lock-in",
+                  "text": "It failed to get repeat transactions. Switching costs are low, so customers and merchants can easily move to another deal site."
+                },
+                {
+                  "term": "Strong competitors",
+                  "text": "Amazon, Google and Facebook entered the daily deal business with more money, more users and better technology."
+                },
+                {
+                  "term": "Easy to copy",
+                  "text": "The business model is not based on an innovative web solution, so the barriers to entry are low and any advantage is hard to keep."
+                },
+                {
+                  "term": "Weak results from new businesses",
+                  "text": "Groupon Goods and Groupon Payments compete with Amazon and PayPal. Revenue stayed at about $3.1 billion in 2016, with a loss of $183 million."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "As a result, investors lost confidence, and the share price fell from $30 to $5 in about five years."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "essay": [
+    {
+      "label": "Question 02",
+      "marks": 30,
+      "parts": [
+        {
+          "part": "a",
+          "marks": 10,
+          "topic": "Porter’s value chain",
+          "lessons": [
+            {
+              "lesson": 3,
+              "slides": "50–60"
+            }
+          ],
+          "question": [
+            "Value chain analysis is useful at the business level to highlight specific activities in the business where information systems are most likely to have a strategic impact. Discuss this model, identify the activities, and describe how the model can be applied to the concept of information technology for a given organization."
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "The model"
+            },
+            {
+              "type": "text",
+              "text": "Michael Porter’s value chain model views the firm as a series of activities that add value to its products or services. It highlights the activities where competitive strategies can best be applied and where information systems can most improve the firm’s competitive position."
+            },
+            {
+              "type": "heading",
+              "text": "The activities, applied to a supermarket chain"
+            },
+            {
+              "type": "table",
+              "head": [
+                "Primary activity",
+                "Meaning",
+                "How IT can help"
+              ],
+              "rows": [
+                [
+                  "Inbound logistics",
+                  "Receiving and storing inputs",
+                  "Automated warehouse and stock control system"
+                ],
+                [
+                  "Operations",
+                  "Turning inputs into the final product",
+                  "Computer-controlled bakery and packing equipment"
+                ],
+                [
+                  "Outbound logistics",
+                  "Storing and distributing the product to buyers",
+                  "Delivery scheduling system for online orders"
+                ],
+                [
+                  "Sales and marketing",
+                  "Helping and encouraging buyers to purchase",
+                  "Loyalty card data used for targeted promotions"
+                ],
+                [
+                  "Service",
+                  "Maintaining or improving the product’s value",
+                  "Online help desk and returns system"
+                ]
+              ]
+            },
+            {
+              "type": "table",
+              "head": [
+                "Support activity",
+                "Meaning",
+                "How IT can help"
+              ],
+              "rows": [
+                [
+                  "Firm infrastructure",
+                  "General management, accounting, legal and planning",
+                  "Accounting system and management dashboards"
+                ],
+                [
+                  "Human resources",
+                  "Recruiting, training and developing staff",
+                  "Staff scheduling and e-learning systems"
+                ],
+                [
+                  "Technology development",
+                  "Improving products and the way activities are done",
+                  "Tools for designing and testing new services"
+                ],
+                [
+                  "Procurement",
+                  "Obtaining purchased inputs",
+                  "Online ordering linked to suppliers"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "How to apply the model"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "1. Identify the activities",
+                  "text": "List the separate activities inside each category."
+                },
+                {
+                  "term": "2. Evaluate them",
+                  "text": "Find the strengths and weaknesses, and compare cost and quality with competitors."
+                },
+                {
+                  "term": "3. Choose where IT matters most",
+                  "text": "Select the activities where a system would lower costs, differentiate the product or bring customers and suppliers closer."
+                },
+                {
+                  "term": "4. Invest and review",
+                  "text": "Introduce the system and check whether the activity now adds more value."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": "b",
+          "marks": 6,
+          "topic": "Customer relationship management",
+          "lessons": [
+            {
+              "lesson": 4,
+              "slides": "18, 29"
+            },
+            {
+              "lesson": 5,
+              "slides": "38"
+            }
+          ],
+          "question": [
+            "What is social CRM and how is it being used?"
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "Meaning"
+            },
+            {
+              "type": "text",
+              "text": "Social CRM adds social networking technologies to customer relationship management. It links a company’s CRM system with social networks, so that customer conversations become part of the customer information the company uses."
+            },
+            {
+              "type": "heading",
+              "text": "How it is used"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Monitoring social media",
+                  "text": "Companies follow comments about their brand and products, and use social media analytics to understand opinions."
+                },
+                {
+                  "term": "Customer service",
+                  "text": "Staff reply to questions and complaints on social networks quickly, before a problem spreads."
+                },
+                {
+                  "term": "Marketing campaigns",
+                  "text": "Companies manage social and web-based campaigns, and target them using customers’ interests."
+                },
+                {
+                  "term": "Improving products",
+                  "text": "Feedback and suggestions from customers are used to develop products."
+                },
+                {
+                  "term": "Building communities",
+                  "text": "Company social networks let customers help each other and feel closer to the brand."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Example: an airline can see a passenger’s complaint on social media, find their booking in the CRM system, and reply with a solution."
+            }
+          ]
+        },
+        {
+          "part": "c",
+          "marks": 8,
+          "topic": "Systems for management levels",
+          "lessons": [
+            {
+              "lesson": 2,
+              "slides": "18–35"
+            }
+          ],
+          "question": [
+            "Identify and discuss the major types of information systems that serve the main management groups within a business. What are the relationships among these systems?"
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "Major types of systems"
+            },
+            {
+              "type": "table",
+              "head": [
+                "System",
+                "Who it serves",
+                "What it does",
+                "Example"
+              ],
+              "rows": [
+                [
+                  "TPS",
+                  "Operational management",
+                  "Performs and records daily routine transactions",
+                  "Payroll, order processing"
+                ],
+                [
+                  "MIS",
+                  "Middle management",
+                  "Gives regular, predefined reports on current performance",
+                  "Monthly sales report by region"
+                ],
+                [
+                  "DSS",
+                  "Middle management",
+                  "Supports non-routine decisions with models and data analysis",
+                  "Voyage-estimating system"
+                ],
+                [
+                  "ESS",
+                  "Senior management",
+                  "Supports strategic, unstructured decisions with dashboards and trends",
+                  "Dashboard of the firm’s financial performance"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Relationships among the systems"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "TPS is the base",
+                  "text": "TPS are major producers of information for the other systems."
+                },
+                {
+                  "term": "MIS uses TPS data",
+                  "text": "It summarizes order, production and accounting data into reports."
+                },
+                {
+                  "term": "DSS uses several sources",
+                  "text": "It may use data from TPS and MIS, along with external information."
+                },
+                {
+                  "term": "ESS is at the top",
+                  "text": "It combines information from MIS and DSS with external data, such as market trends."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Information therefore flows up from daily transactions to strategic decisions. If the TPS data are wrong, the reports and decisions above them will also be wrong."
+            }
+          ]
+        },
+        {
+          "part": "d",
+          "marks": 6,
+          "topic": "Customer intimacy",
+          "lessons": [
+            {
+              "lesson": 1,
+              "slides": "18"
+            },
+            {
+              "lesson": 4,
+              "slides": "18, 24, 25"
+            },
+            {
+              "lesson": 3,
+              "slides": "45, 47"
+            }
+          ],
+          "question": [
+            "You work for an auto manufacturer and distributor. How could you use information systems to achieve greater customer intimacy?"
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "Customer intimacy means knowing and serving customers so well that they return, which raises revenue and profit. An auto company could use these systems."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "CRM database",
+                  "text": "Keep one record for each customer with their vehicles, purchases, service history and preferences, shared with all dealers."
+                },
+                {
+                  "term": "Service reminders",
+                  "text": "Use the vehicle’s age and mileage to remind the owner about services, warranty and insurance dates."
+                },
+                {
+                  "term": "Online car configurator",
+                  "text": "Let customers choose the colour, engine and features, and send the order to production. This is mass customization."
+                },
+                {
+                  "term": "Analytical CRM",
+                  "text": "Analyze customer data to find the most valuable customers and to offer a suitable new model at the right time."
+                },
+                {
+                  "term": "Customer app and social CRM",
+                  "text": "Let customers book services, track repairs, give feedback and get quick answers."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Result: customers feel known and well served, so they are more loyal and less likely to switch to another brand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Question 03",
+      "marks": 20,
+      "parts": [
+        {
+          "part": "a",
+          "marks": 10,
+          "topic": "Evaluating an IT investment",
+          "lessons": [
+            {
+              "lesson": 1,
+              "slides": "28, 29, 33–38"
+            },
+            {
+              "lesson": 3,
+              "slides": "59, 60"
+            },
+            {
+              "lesson": 4,
+              "slides": "27"
+            }
+          ],
+          "question": [
+            "You are the CIO at an insurance firm and a manager has proposed implementing expensive new project management software that would help increase the efficiency of the IT staff. The idea of improved efficiency sounds good, but is there any way you can evaluate her decision before purchasing the software? Be specific."
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "Yes. Investing in information technology does not guarantee good returns, so the proposal should be tested against business value before any money is spent."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "1. Link it to business value",
+                  "text": "Check whether the software supports a strategic objective, such as operational excellence, and leads to higher productivity, higher revenue or a better strategic position."
+                },
+                {
+                  "term": "2. Use value chain analysis",
+                  "text": "Find the activity the software would improve. IT work is a support activity, so ask how much it improves the primary activities, such as selling policies and handling claims."
+                },
+                {
+                  "term": "3. Measure the current situation",
+                  "text": "Record today’s figures, such as projects finished late, hours spent on project administration, and cost per project."
+                },
+                {
+                  "term": "4. Compare total cost with benefits",
+                  "text": "Include licences, implementation, training, data transfer, maintenance and the cost of leaving the vendor later. Compare this with the value of the time saved."
+                },
+                {
+                  "term": "5. Check complementary assets",
+                  "text": "Returns depend on organizational assets (efficient processes, supportive culture), managerial assets (senior management support, training) and social assets (standards, vendor support)."
+                },
+                {
+                  "term": "6. Check the sociotechnical fit",
+                  "text": "Ask the IT staff whether it suits the way they work, and what must change in both the software and the work processes."
+                },
+                {
+                  "term": "7. Compare the alternatives",
+                  "text": "Look at cheaper products, cloud versions, or improving the current process without new software."
+                },
+                {
+                  "term": "8. Run a pilot",
+                  "text": "Test it with one team for a fixed time, and compare the results with the figures from step 3."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Simple example"
+            },
+            {
+              "type": "text",
+              "text": "If 20 staff each save 2 hours a week, that is 40 hours a week, or about 2,000 hours in a 50-week year. If one hour costs $15, the benefit is about $30,000 a year. If the total cost is $50,000, the software pays for itself in a little under two years, but only if staff really use it."
+            },
+            {
+              "type": "text",
+              "text": "Decision: approve the purchase only if the pilot proves the improvement and the benefits are greater than the total cost."
+            }
+          ],
+          "caution": "The lecture notes don’t name one method for this question. This answer combines the lecture ideas with normal cost and benefit checks, so ask your lecturer which model they expect."
+        },
+        {
+          "part": "b",
+          "marks": 10,
+          "topic": "Managerial roles",
+          "lessons": [
+            {
+              "lesson": 7,
+              "slides": "9–11"
+            }
+          ],
+          "question": [
+            "What are managerial roles and explain in detail the three main categories of managerial roles?"
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "Managerial roles are the activities that managers are expected to perform in an organization. Mintzberg’s behavioral model groups them into three categories with ten roles. It describes what managers really do, while the classical model only lists planning, organizing, coordinating, deciding and controlling."
+            },
+            {
+              "type": "heading",
+              "text": "1. Interpersonal roles"
+            },
+            {
+              "type": "text",
+              "text": "The manager represents the organization and works with people."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Figurehead",
+                  "text": "Represents the company at formal events, such as giving out employee awards."
+                },
+                {
+                  "term": "Leader",
+                  "text": "Motivates, guides and supports employees."
+                },
+                {
+                  "term": "Liaison",
+                  "text": "Connects people inside and outside the organization."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "2. Informational roles"
+            },
+            {
+              "type": "text",
+              "text": "The manager receives and shares information."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Nerve center",
+                  "text": "Receives the latest, most important information about the organization. MIS and ESS support this role."
+                },
+                {
+                  "term": "Disseminator",
+                  "text": "Passes information to the people who need it, for example by e-mail."
+                },
+                {
+                  "term": "Spokesperson",
+                  "text": "Gives information about the organization to outsiders, for example in a webinar."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "3. Decisional roles"
+            },
+            {
+              "type": "text",
+              "text": "The manager makes decisions."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Entrepreneur",
+                  "text": "Starts new activities and improvements."
+                },
+                {
+                  "term": "Disturbance handler",
+                  "text": "Responds to problems and conflicts."
+                },
+                {
+                  "term": "Resource allocator",
+                  "text": "Decides how to divide money, people and equipment. DSS and business intelligence support this role."
+                },
+                {
+                  "term": "Negotiator",
+                  "text": "Negotiates and settles disagreements between groups."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Information systems support only some of these roles. In the lecture table, no systems exist for the entrepreneur, disturbance handler and negotiator roles."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

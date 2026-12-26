@@ -23,7 +23,7 @@ Then open http://localhost:5173/lumio/
 | `npm run build` | Builds the site into `dist` |
 | `npm run preview` | Shows the built site locally |
 | `npm run lint` | Checks the code for problems |
-| `npm test` | Checks that every question is complete |
+| `npm test` | Checks that every question and answer is complete |
 
 ## CI/CD
 

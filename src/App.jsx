@@ -9,6 +9,8 @@ import NotFound from './pages/NotFound.jsx'
 import PastPapers from './pages/PastPapers.jsx'
 import PracticeQuiz from './pages/PracticeQuiz.jsx'
 import PracticeQuizzes from './pages/PracticeQuizzes.jsx'
+import WrittenPaper from './pages/WrittenPaper.jsx'
+import WrittenYears from './pages/WrittenYears.jsx'
 
 function App() {
   const { pathname } = useLocation()
@@ -32,6 +34,10 @@ function App() {
           <Route path="/mis/past-papers" element={<PastPapers />} />
           <Route path="/mis/past-papers/mcq" element={<McqYears />} />
           <Route path="/mis/past-papers/mcq/:paperId" element={<McqPaper />} />
+          <Route path="/mis/past-papers/case-study" element={<WrittenYears type="case" />} />
+          <Route path="/mis/past-papers/case-study/:paperId" element={<WrittenPaper type="case" />} />
+          <Route path="/mis/past-papers/essay" element={<WrittenYears type="essay" />} />
+          <Route path="/mis/past-papers/essay/:paperId" element={<WrittenPaper type="essay" />} />
           <Route path="/mis/practice-quiz" element={<PracticeQuizzes />} />
           <Route path="/mis/practice-quiz/:quizId" element={<PracticeQuiz />} />
           <Route path="*" element={<NotFound />} />

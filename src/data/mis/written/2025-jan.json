@@ -1,0 +1,586 @@
+{
+  "case": [
+    {
+      "label": "Question 01, Part I",
+      "marks": 12,
+      "title": "Kroger Co.",
+      "text": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "term": "Company",
+              "text": "A large American supermarket company, founded in 1883 and managed from Cincinnati. Sales were over $70 billion in 2008."
+            },
+            {
+              "term": "Stores",
+              "text": "It has 2,477 supermarkets and multi-department stores, along with convenience stores, jewelry stores and fuel centers."
+            },
+            {
+              "term": "Store types",
+              "text": "Multi-department stores sell over 225 thousand products in one place. Price-impact warehouse stores serve customers with smaller budgets and stock ethnic products for the local area."
+            },
+            {
+              "term": "Own brands",
+              "text": "Its 42 manufacturing plants make almost half of its private label products, which are arranged in three levels."
+            },
+            {
+              "term": "Kroger Value",
+              "text": "The low-price line for basic items, renamed in 2007. Its labels are in English and Spanish."
+            },
+            {
+              "term": "Customer promise",
+              "text": "Customers who are unhappy with a Kroger product can swap it for a national brand free of charge."
+            },
+            {
+              "term": "Local buying",
+              "text": "Each retail division can buy products that suit its own community."
+            }
+          ]
+        }
+      ],
+      "source": "https://business-essay.com/the-kroger-co-case-study/, The Kroger Co.: Case Study, accessed on 3rd January 2025",
+      "parts": [
+        {
+          "part": "a",
+          "marks": 6,
+          "topic": "Customer intimacy",
+          "lessons": [
+            {
+              "lesson": 1,
+              "slides": "18"
+            },
+            {
+              "lesson": 4,
+              "slides": "18, 23–25"
+            },
+            {
+              "lesson": 3,
+              "slides": "47"
+            }
+          ],
+          "question": [
+            "What are the activities conducted by Kroger Co. to have good customer satisfaction. Mention how to enhance further to improve customer intimacy."
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "What Kroger does now"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Wide choice in one place",
+                  "text": "Multi-department stores offer more than 225 thousand food, general merchandise and apparel products."
+                },
+                {
+                  "term": "Products for different budgets",
+                  "text": "Customers can choose national brands, private labels or the low-priced Kroger Value line. Price-impact warehouse stores serve budget-conscious customers."
+                },
+                {
+                  "term": "Satisfaction promise",
+                  "text": "A customer who is not satisfied with a Kroger product can replace it with a national brand at no cost."
+                },
+                {
+                  "term": "Local focus",
+                  "text": "Each retail division can buy products that match the needs of its local community, including ethnic products."
+                },
+                {
+                  "term": "Clear labels",
+                  "text": "Kroger Value products carry labels in both English and Spanish."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "How to improve customer intimacy"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "CRM system with a loyalty card",
+                  "text": "Record each customer’s purchases and preferences to give one complete view of the customer."
+                },
+                {
+                  "term": "Analytical CRM",
+                  "text": "Analyze the data to find valuable customers and customers who may leave, and send them personal offers."
+                },
+                {
+                  "term": "Mobile app",
+                  "text": "Offer digital shopping lists, personal coupons and suggestions based on past purchases."
+                },
+                {
+                  "term": "Social CRM and online feedback",
+                  "text": "Collect opinions and answer complaints quickly, then use the feedback when choosing local products."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": "b",
+          "marks": 6,
+          "topic": "E-commerce business and revenue models",
+          "lessons": [
+            {
+              "lesson": 5,
+              "slides": "21, 23, 30, 33"
+            }
+          ],
+          "question": [
+            "Based on the current Kroger Co. business model, suggest the best e-commerce business model and the revenue model that can be applied to move the business towards e-commerce application. Provide proper justification for the selection."
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "Business model: e-tailer (bricks-and-clicks)"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Fits the current business",
+                  "text": "Kroger is a retailer that already sells products directly to customers. A bricks-and-clicks e-tailer is an online division of an existing store that carries the same products."
+                },
+                {
+                  "term": "Uses existing assets",
+                  "text": "Its 2,477 supermarkets and multi-department stores can work as pickup and delivery points, so customers get fresh food quickly."
+                },
+                {
+                  "term": "Adds value for customers",
+                  "text": "They get convenient 24/7 shopping with a large selection."
+                },
+                {
+                  "term": "Helps private labels",
+                  "text": "Kroger can promote its own brands online directly to customers."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Revenue model: sales revenue model"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Matches how Kroger earns now",
+                  "text": "It earns money by selling goods to customers, using online payments such as cards and mobile payments."
+                },
+                {
+                  "term": "Simple for customers",
+                  "text": "They pay only for what they buy, as they do in the store."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Other models fit less well. A market creator earns from other sellers’ transactions, and a content provider sells digital content, but Kroger owns and sells physical products. Later, Kroger could add a subscription for free delivery or advertising from national brands as extra income."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Question 02",
+      "marks": 25,
+      "title": "United Parcel Service (UPS)",
+      "text": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "term": "Company",
+              "text": "Started in 1907 and now the global leader in delivering packages by road and air, serving more than 220 countries and territories."
+            },
+            {
+              "term": "Competition and suppliers",
+              "text": "It competes with FedEx and the U.S. Postal Service. It relies on a few big suppliers of fuel, rail, air freight and logistics, and changing them would be expensive."
+            },
+            {
+              "term": "IT spending",
+              "text": "More than $1 billion a year, to keep service high and costs low."
+            },
+            {
+              "term": "Smart labels",
+              "text": "Each package has a bar code with its sender, destination and arrival details. The data reach UPS before the package is collected."
+            },
+            {
+              "term": "ORION",
+              "text": "Routing software that plans each driver’s best route using traffic, weather and stops. One mile less per driver each day saves $50 million a year."
+            },
+            {
+              "term": "DIAD",
+              "text": "The driver’s handheld computer. It downloads the route, captures signatures and sends delivery data, which appear online in under 60 seconds."
+            },
+            {
+              "term": "Tracking",
+              "text": "Bar code scanners follow each package, so staff can check its status, answer customers and reroute it."
+            },
+            {
+              "term": "Customer tools",
+              "text": "On the website and mobile apps, customers can track packages, calculate rates, print labels and book pickups. Businesses can add these functions to their own websites."
+            }
+          ]
+        }
+      ],
+      "source": "Laudon, K. and Laudon, J., 2020, Management Information Systems: Managing the Digital Firm, Sixteenth Edition, Prentice Hall",
+      "parts": [
+        {
+          "part": "a",
+          "marks": 6,
+          "topic": "Strategic business objectives",
+          "lessons": [
+            {
+              "lesson": 1,
+              "slides": "15–21"
+            }
+          ],
+          "question": [
+            "Describe three (03) strategic business objectives that UPS can achieve using its existing information systems."
+          ],
+          "answer": [
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "1. Operational excellence",
+                  "text": "ORION creates the most efficient route for each driver, using traffic, weather and stop locations. Cutting one mile from each driver’s daily route saves $50 million a year."
+                },
+                {
+                  "term": "2. Customer and supplier intimacy",
+                  "text": "Customers can track packages, calculate rates, print labels and schedule pickups on the website or mobile app. They can also add UPS functions to their own websites, which ties them closer to UPS."
+                },
+                {
+                  "term": "3. Improved decision making",
+                  "text": "The DIAD and bar code scanners send package data to the central computer in less than 60 seconds. Staff can monitor packages and reroute them using real-time data."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Competitive advantage is another good choice, because heavy investment in IT helps UPS keep its leadership in small-package delivery over FedEx and the U.S. Postal Service."
+            }
+          ]
+        },
+        {
+          "part": "b",
+          "marks": 6,
+          "topic": "Systems for management levels",
+          "lessons": [
+            {
+              "lesson": 2,
+              "slides": "18–35"
+            },
+            {
+              "lesson": 7,
+              "slides": "5, 6"
+            }
+          ],
+          "question": [
+            "Explain how the existing information systems support the different levels of management at UPS, providing that one decision can be made by a manager."
+          ],
+          "answer": [
+            {
+              "type": "table",
+              "head": [
+                "Level",
+                "How the systems help",
+                "Example decision"
+              ],
+              "rows": [
+                [
+                  "Operational management",
+                  "Bar code scanning, the DIAD and package tracking work as transaction processing systems. They record each pickup, movement and delivery.",
+                  "Should this delayed package be rerouted today?"
+                ],
+                [
+                  "Middle management",
+                  "Data from tracking and ORION can be summarized in reports and used to compare routes and centers. ORION also works like a decision support system for routing.",
+                  "How many drivers and vehicles should this center use next month?"
+                ],
+                [
+                  "Senior management",
+                  "Summarized delivery, cost and service data, combined with external data on competitors, can support long-term planning.",
+                  "Should UPS invest in a new distribution center or a new market?"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The operational systems supply the data for the levels above them. The case describes operational systems in detail but does not name separate reporting or executive systems, so the middle and senior rows show how the existing data can be used."
+            }
+          ]
+        },
+        {
+          "part": "c",
+          "marks": 10,
+          "topic": "Porter’s competitive forces",
+          "lessons": [
+            {
+              "lesson": 3,
+              "slides": "38–42, 47, 49"
+            }
+          ],
+          "question": [
+            "Explain how the existing information systems at UPS impact the five driving forces in Michael Porter’s Competitive Forces Model."
+          ],
+          "answer": [
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "1. Traditional competitors",
+                  "text": "FedEx and the U.S. Postal Service compete strongly. ORION lowers UPS’s costs, and tracking improves its service, so UPS can compete on both price and quality. Competitors can copy these systems, so UPS must keep investing."
+                },
+                {
+                  "term": "2. New market entrants",
+                  "text": "The threat is low. A new company would need vehicles, aircraft, a global network and advanced systems. UPS spends more than $1 billion a year to maintain its service and efficiency, which is hard for a new firm to match."
+                },
+                {
+                  "term": "3. Substitute products and services",
+                  "text": "E-mail and digital documents can replace paper documents, and customers could use local couriers. UPS reduces this threat with services that are hard to replace, such as real-time tracking, proof of delivery and online shipping tools. Physical packages still need delivery."
+                },
+                {
+                  "term": "4. Bargaining power of customers",
+                  "text": "Customers can compare prices online and move to FedEx, which gives them power. UPS reduces this by letting businesses build UPS tracking and cost calculation into their own websites. This raises switching costs and loyalty."
+                },
+                {
+                  "term": "5. Bargaining power of suppliers",
+                  "text": "UPS depends on a limited number of major suppliers for fuel, air freight, rail and logistics, and changing them is expensive, so suppliers have fairly high power. ORION reduces fuel use, which lowers this dependence a little, but the systems do not remove it."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Overall, the systems are strongest against competitors, new entrants and customers. They have the least effect on supplier power."
+            }
+          ]
+        },
+        {
+          "part": "d",
+          "marks": 3,
+          "topic": "Customer relationship management",
+          "lessons": [
+            {
+              "lesson": 4,
+              "slides": "24–26"
+            }
+          ],
+          "question": [
+            "Suggest an additional information system that you identified as necessary for UPS, along with the appropriate reasons/s."
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "Suggested system: an analytical customer relationship management (CRM) system."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Need",
+                  "text": "UPS collects a large amount of shipping data, but the case describes using it for tracking and customer questions, not for understanding customers."
+                },
+                {
+                  "term": "Benefit",
+                  "text": "UPS could find its most profitable customers, notice customers who are shipping less, and offer them better service or prices before they move to a competitor."
+                },
+                {
+                  "term": "Why it matters",
+                  "text": "Competition from FedEx and the U.S. Postal Service is strong, and keeping customers costs less than finding new ones."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Other systems are also acceptable if you justify them, such as a supply chain management system to manage the limited number of major suppliers."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "essay": [
+    {
+      "label": "Question 01, Part II",
+      "marks": 18,
+      "parts": [
+        {
+          "part": "a",
+          "marks": 5,
+          "topic": "Agency theory",
+          "lessons": [
+            {
+              "lesson": 3,
+              "slides": "28–31"
+            }
+          ],
+          "question": [
+            "Define what is meant by the term “Agency theory” and explain how effective information systems will reduce the agency cost in an organization."
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "Agency theory"
+            },
+            {
+              "type": "text",
+              "text": "Agency theory views the firm as a “nexus of contracts” among self-interested individuals, not as one unified, profit-maximizing entity. A principal (owner) employs agents (employees) to work on their behalf. Agents may follow their own interests, so they need constant supervision. The cost of supervising and managing them is the agency cost, and it rises as the firm grows."
+            },
+            {
+              "type": "heading",
+              "text": "How information systems reduce agency cost"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Easier monitoring",
+                  "text": "Managers can see work, sales and spending in real time without checking each person."
+                },
+                {
+                  "term": "Wider span of control",
+                  "text": "One manager can supervise more employees, so fewer supervisors and management layers are needed."
+                },
+                {
+                  "term": "Automated control",
+                  "text": "Systems can enforce rules, such as approval limits for payments."
+                },
+                {
+                  "term": "Clear performance data",
+                  "text": "Reports show each employee’s results, so rewards can match the owner’s goals."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Example: a delivery company can follow its drivers with GPS and a mobile app, so it needs fewer supervisors. The firm can then grow without a large rise in agency cost."
+            }
+          ]
+        },
+        {
+          "part": "b",
+          "marks": 7,
+          "topic": "Decision making and business intelligence",
+          "lessons": [
+            {
+              "lesson": 7,
+              "slides": "15–18"
+            }
+          ],
+          "question": [
+            "Suppose you are an analyst for a firm that imports and distributes specialty oils and vinegars, and they are considering the development of a business intelligence capability for the firm. Identify the key elements that will be required to develop the business intelligence environment."
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "A business intelligence environment has six elements. For this firm they would be as follows."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "1. Data from the business environment",
+                  "text": "Sales orders, stock levels, import costs, supplier and shipping data, website visits, customer feedback, and external data such as exchange rates."
+                },
+                {
+                  "term": "2. Business intelligence infrastructure",
+                  "text": "A database and a data warehouse that combine this data, with a data mart for areas such as sales."
+                },
+                {
+                  "term": "3. Business analytics toolset",
+                  "text": "Production reports, OLAP, data mining and statistical models. For example, they could forecast demand for olive oil in the holiday season."
+                },
+                {
+                  "term": "4. Managerial users and methods",
+                  "text": "Managers who set the strategy and measure performance with forecasts and a balanced scorecard."
+                },
+                {
+                  "term": "5. Delivery platform",
+                  "text": "MIS for routine reports, DSS for questions such as what happens if import costs rise by 10%, and ESS for senior managers."
+                },
+                {
+                  "term": "6. User interface",
+                  "text": "Dashboards, charts and mobile reports that are easy to understand."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "These elements only work with a strong database foundation, good-quality data and an involved management team that asks intelligent questions."
+            }
+          ]
+        },
+        {
+          "part": "c",
+          "marks": 6,
+          "topic": "Digital firm and knowledge",
+          "lessons": [
+            {
+              "lesson": 1,
+              "slides": "9"
+            },
+            {
+              "lesson": 6,
+              "slides": "5, 7, 8"
+            }
+          ],
+          "question": [
+            "“Knowledge increases exponentially” is a phrase with which we are all familiar. By using suitable example, explain how does this concept apply to the emergence of the digital firm?"
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "The concept"
+            },
+            {
+              "type": "text",
+              "text": "Knowledge grows faster and faster because new knowledge is built on existing knowledge. It also has network effects: its value increases as more people share it."
+            },
+            {
+              "type": "heading",
+              "text": "Link to the digital firm"
+            },
+            {
+              "type": "text",
+              "text": "In a digital firm, significant business relationships are digitally enabled, core processes run on digital networks, and key assets are managed digitally. This helps knowledge grow quickly in three ways."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "More knowledge is captured",
+                  "text": "Every digital transaction creates data that can be turned into knowledge."
+                },
+                {
+                  "term": "It is shared immediately",
+                  "text": "Employees, suppliers and customers can use it at any time and from any place (time shifting and space shifting)."
+                },
+                {
+                  "term": "It is used again",
+                  "text": "New knowledge improves products and processes, which attract more users and create more data."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Example: Netflix"
+            },
+            {
+              "type": "text",
+              "text": "Netflix records what its customers watch and uses this to recommend programs. Better recommendations attract more viewing, which gives Netflix more knowledge about its customers. This cycle helps it sense changes and respond faster than a traditional video rental shop."
+            },
+            {
+              "type": "text",
+              "text": "Growing knowledge therefore pushes firms to become digital, and digital firms make knowledge grow even faster."
+            }
+          ],
+          "caution": "The phrase in this question does not appear in the lecture notes. This answer connects the digital firm (Lesson 1) with the network effects of knowledge (Lesson 6), so check the expected answer with your lecturer."
+        }
+      ]
+    }
+  ]
+}

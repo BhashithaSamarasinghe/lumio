@@ -550,6 +550,212 @@ a.card:hover {
   font-weight: 600;
 }
 
+/* Case study and essay */
+
+.written-group + .written-group {
+  margin-top: 3rem;
+}
+
+.written-label {
+  margin: 0.25rem 0 1rem;
+  color: var(--muted);
+}
+
+.written-question,
+.case-text {
+  margin-bottom: 1rem;
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+}
+
+.written-top,
+.area-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.written-top h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.written-top h3 span {
+  margin-left: 0.5rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.lesson-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.875rem;
+}
+
+.lesson-tags .lesson-tag,
+.area-top .lesson-tag {
+  position: static;
+}
+
+.written-question .question-text {
+  margin-bottom: 0;
+}
+
+.answer {
+  margin-top: 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.answer summary,
+.case-text summary {
+  padding-block: 0.5rem;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.case-text {
+  padding-block: 0.5rem;
+}
+
+.prose {
+  max-width: 46rem;
+  line-height: 1.6;
+}
+
+.prose p,
+.prose ul,
+.prose ol {
+  margin: 0.75rem 0;
+}
+
+.prose h4 {
+  margin: 1.5rem 0 0.5rem;
+  font-size: 1.0625rem;
+  color: var(--heading);
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.25rem;
+}
+
+.prose ul.numbered {
+  padding-left: 0;
+  list-style: none;
+}
+
+.prose li {
+  margin-block: 0.375rem;
+}
+
+.caution {
+  padding: 0.625rem 0.875rem;
+  font-size: 0.9375rem;
+  border: 1px solid var(--accent);
+  border-radius: 0.5rem;
+}
+
+.table-scroll {
+  margin: 0.75rem 0;
+  overflow-x: auto;
+}
+
+.table-scroll table {
+  width: 100%;
+  min-width: 32rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  border-collapse: collapse;
+}
+
+.table-scroll th,
+.table-scroll td {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid var(--border);
+}
+
+.table-scroll th {
+  background: var(--background);
+}
+
+.exam-areas {
+  margin-top: 2.5rem;
+}
+
+.exam-areas > p {
+  margin: 0.5rem 0 1rem;
+  color: var(--muted);
+}
+
+.exam-areas ul {
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.exam-areas li {
+  padding-block: 0.875rem;
+  border-top: 1px solid var(--border);
+}
+
+.area-top .lesson-tag {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.area-bar {
+  height: 0.5rem;
+  margin-block: 0.5rem;
+  overflow: hidden;
+  background: var(--border);
+  border-radius: 999px;
+}
+
+.area-bar span {
+  display: block;
+  height: 100%;
+}
+
+.area-bar [data-lesson='1'] {
+  background: var(--lesson-1);
+}
+.area-bar [data-lesson='2'] {
+  background: var(--lesson-2);
+}
+.area-bar [data-lesson='3'] {
+  background: var(--lesson-3);
+}
+.area-bar [data-lesson='4'] {
+  background: var(--lesson-4);
+}
+.area-bar [data-lesson='5'] {
+  background: var(--lesson-5);
+}
+.area-bar [data-lesson='6'] {
+  background: var(--lesson-6);
+}
+.area-bar [data-lesson='7'] {
+  background: var(--lesson-7);
+}
+
+.area-topics,
+.area-years {
+  margin: 0;
+}
+
+.area-years {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
 /* Buttons */
 
 .quiz-actions {

@@ -1,0 +1,521 @@
+{
+  "case": [
+    {
+      "label": "Question 01",
+      "marks": 25,
+      "title": "LG Electronics",
+      "text": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "term": "Company",
+              "text": "A global electronics brand that sells in 49 countries and has factories in several of them."
+            },
+            {
+              "term": "Problem",
+              "text": "Its logistics network could not cope. Outside logistics companies (3PL providers) ran most of its transport using fixed routes, and LG had no logistics expertise of its own."
+            },
+            {
+              "term": "Effect on managers",
+              "text": "They had very little control over transport planning, could not see bottlenecks coming, and made rushed fixes."
+            },
+            {
+              "term": "Solution",
+              "text": "LG Electronics Europe chose supply chain software from JDA, a vendor that other LG divisions already used."
+            },
+            {
+              "term": "Transportation Modeler",
+              "text": "Designs the best network by testing what-if scenarios for hubs, carriers, order consolidation, cost and service level."
+            },
+            {
+              "term": "Transportation Manager",
+              "text": "Puts the chosen design into practice and manages transport orders as conditions change."
+            },
+            {
+              "term": "Result",
+              "text": "All managers share one source of logistics data, suppliers are connected through shared workflows, and freight audits explain spending. LG now works with its 3PL providers as partners."
+            },
+            {
+              "term": "Support",
+              "text": "JDA also provided consulting, education and support during implementation."
+            }
+          ]
+        }
+      ],
+      "source": "Adapted from: Laudon, K. and Laudon, J., 2020 Management Information Systems: Managing the Digital Firm, Sixteenth Edition, Prentice Hall",
+      "parts": [
+        {
+          "part": "a",
+          "marks": 10,
+          "topic": "Supply chain management",
+          "lessons": [
+            {
+              "lesson": 4,
+              "slides": "8, 10, 13"
+            }
+          ],
+          "question": [
+            "Identify the supply chain management problems LG Electronics faced.",
+            "What was the business impact of its inability to manage its supply chain well?"
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "Supply chain problems"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Inadequate logistics network",
+                  "text": "The network was overtaxed and could not support a company present in 49 countries."
+                },
+                {
+                  "term": "Dependence on 3PL providers",
+                  "text": "Most transportation was outsourced, so managers had little or no control over transportation planning."
+                },
+                {
+                  "term": "No internal expertise",
+                  "text": "LG had no logistics knowledge of its own to question or improve what the providers did."
+                },
+                {
+                  "term": "Poor visibility",
+                  "text": "Managers could not see what was happening in the logistics network, so they could not spot bottlenecks early."
+                },
+                {
+                  "term": "Fixed routing",
+                  "text": "The outsourced systems used fixed routes, so LG could not optimize carriers, loads and capacity."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Business impact"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Higher costs",
+                  "text": "Inefficient loads, routes and carrier choices raised transportation costs. Supply chain inefficiencies can waste up to 25% of operating expenses."
+                },
+                {
+                  "term": "Reactive decisions",
+                  "text": "Managers reacted to problems after they happened, and these quick fixes were often poor ones."
+                },
+                {
+                  "term": "Slow response to change",
+                  "text": "LG could not easily adjust when demand, fuel costs or shipping rates changed."
+                },
+                {
+                  "term": "Weak performance control",
+                  "text": "Without shared data or evaluation tools, LG could not measure its carriers or its logistics spending properly."
+                },
+                {
+                  "term": "Risk to customer service",
+                  "text": "Bottlenecks can delay deliveries, which can reduce customer satisfaction and sales."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": "b",
+          "marks": 10,
+          "topic": "Supply chain management",
+          "lessons": [
+            {
+              "lesson": 4,
+              "slides": "12, 14, 16, 17"
+            },
+            {
+              "lesson": 1,
+              "slides": "16, 19"
+            }
+          ],
+          "question": [
+            "How did implementing JDA Software solutions change the way LG ran its business?"
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "JDA gave LG Electronics Europe a supply chain planning and execution system. It moved LG from depending on outside providers to managing its own logistics together with partners."
+            },
+            {
+              "type": "table",
+              "head": [
+                "Before JDA",
+                "After JDA"
+              ],
+              "rows": [
+                [
+                  "3PL providers controlled transportation planning",
+                  "LG controls planning and works in partnership with its 3PL providers"
+                ],
+                [
+                  "Fixed routes",
+                  "Flexible strategies that adapt to demand, shipping rates and fuel costs"
+                ],
+                [
+                  "Little logistics visibility",
+                  "One shared source of logistics data for all managers"
+                ],
+                [
+                  "Reactive fixes after problems happened",
+                  "What-if scenarios used to plan ahead"
+                ],
+                [
+                  "Little insight into spending",
+                  "Freight audits give detailed statistics on logistics spending"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "How each tool changed the work"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Transportation Modeler (planning)",
+                  "text": "Models an ideal logistics network. It consolidates orders, sets up transportation hubs and selects carriers based on cost and service level."
+                },
+                {
+                  "term": "Transportation Manager (execution)",
+                  "text": "Turns the chosen model into a working network and manages transportation orders dynamically."
+                },
+                {
+                  "term": "Cross-company workflows",
+                  "text": "Connect LG to its supplier network, so information is shared between companies and not kept inside one firm."
+                },
+                {
+                  "term": "JDA Services",
+                  "text": "Consulting, education and support helped LG build the skills it did not have before."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Result"
+            },
+            {
+              "type": "text",
+              "text": "LG gained operational excellence through lower cost and better use of capacity, and improved decision making through shared, up-to-date data. These match the business value of SCM systems: better delivery service, better use of assets and matching supply to demand."
+            }
+          ]
+        },
+        {
+          "part": "c",
+          "marks": 5,
+          "topic": "Decision making and business intelligence",
+          "lessons": [
+            {
+              "lesson": 7,
+              "slides": "4, 6, 25"
+            },
+            {
+              "lesson": 2,
+              "slides": "28, 29"
+            },
+            {
+              "lesson": 4,
+              "slides": "12"
+            }
+          ],
+          "question": [
+            "Describe two types of decisions that managers can take with the help of JDA Software."
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "1. Planning the logistics network (semistructured decision)"
+            },
+            {
+              "type": "text",
+              "text": "Managers decide where to place transportation hubs and which carriers to use. Transportation Modeler acts like a model-driven decision support system. Managers change costs, service levels and requirements in what-if scenarios, compare the results, and then use their own judgement to choose."
+            },
+            {
+              "type": "heading",
+              "text": "2. Managing daily transportation orders (structured decision)"
+            },
+            {
+              "type": "text",
+              "text": "Managers decide how to consolidate orders, and which carrier and route to use for each shipment. Transportation Manager applies the agreed network and rules to current orders, so these frequent, routine decisions follow a clear procedure."
+            },
+            {
+              "type": "text",
+              "text": "Freight audit data can also support a third decision: whether to keep or replace a carrier, based on its cost and performance."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "essay": [
+    {
+      "label": "Question 02",
+      "marks": 35,
+      "parts": [
+        {
+          "part": "a",
+          "marks": 7,
+          "topic": "Strategic business objectives",
+          "lessons": [
+            {
+              "lesson": 1,
+              "slides": "10, 15–21"
+            }
+          ],
+          "question": [
+            "“There is a growing interdependence between a firm’s ability to use information technology and its ability to implement corporate strategies and achieve corporate goals.”",
+            "Using appropriate examples, describe three (03) strategic business objectives that can be achieved by business firms through investments in information systems."
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "What a business would like to do often depends on what its systems will permit it to do. Firms therefore invest in information systems to achieve strategic business objectives. Three of the six objectives are described below."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "1. Operational excellence",
+                  "text": "Improving efficiency to reach higher profitability. Example: Walmart’s Retail Link system connects suppliers to its stores, so items are restocked quickly and with less cost."
+                },
+                {
+                  "term": "2. New products, services and business models",
+                  "text": "Information systems make it possible to create and deliver things in new ways. Example: Uber’s app connects drivers and passengers, and Netflix delivers films over the Internet."
+                },
+                {
+                  "term": "3. Customer and supplier intimacy",
+                  "text": "Knowing customers well brings them back, which raises revenue and profit. Close links with suppliers lower costs. Example: high-end hotels record guests’ preferences and use them to customize the room."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The other three objectives are improved decision making, competitive advantage and survival. You could use any three. For each one, give the meaning, how an information system helps, and an example."
+            }
+          ]
+        },
+        {
+          "part": "b",
+          "marks": 6,
+          "topic": "Collaboration and social business",
+          "lessons": [
+            {
+              "lesson": 2,
+              "slides": "43–47"
+            }
+          ],
+          "question": [
+            "What is meant by the term “social business”?",
+            "Briefly discuss two (02) benefits of social business for an organization."
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "Meaning"
+            },
+            {
+              "type": "text",
+              "text": "Social business is the use of social networking platforms, both internal and external, to engage employees, customers and suppliers. Its goal is to deepen interactions and to speed up information sharing, innovation and decision making. It is built on “conversations” and needs information transparency."
+            },
+            {
+              "type": "heading",
+              "text": "Two benefits"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "1. Faster information sharing and better productivity",
+                  "text": "Employees can use shared workspaces, blogs and wikis to exchange knowledge directly, without waiting for executives to pass it on. Problems are solved faster and work is not repeated."
+                },
+                {
+                  "term": "2. Better customer service and innovation",
+                  "text": "A company can talk with customers on social media, learn what they like and dislike, and use crowdsourcing to collect new ideas. This leads to better products and stronger relationships."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part": "c",
+          "marks": 9,
+          "topic": "Digital markets",
+          "lessons": [
+            {
+              "lesson": 5,
+              "slides": "14–17"
+            }
+          ],
+          "question": [
+            "Define the terms “information asymmetry” and “disintermediation”.",
+            "Describe how the Internet affects the marketplace in terms of information asymmetry and disintermediation, using examples."
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "Definitions"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Information asymmetry",
+                  "text": "When one party in a transaction has more information that is important for the transaction than the other party."
+                },
+                {
+                  "term": "Disintermediation",
+                  "text": "The removal of organizations or business process layers responsible for intermediary steps in a value chain."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Effect of the Internet on information asymmetry"
+            },
+            {
+              "type": "text",
+              "text": "The Internet reduces information asymmetry. Buyers can compare prices, read reviews and check product details before they buy. This lowers search costs and gives customers more bargaining power."
+            },
+            {
+              "type": "text",
+              "text": "Example: in the past, only a car dealer knew the real market price of a used car. Now a buyer can compare many similar cars on a site such as ikman.lk before negotiating."
+            },
+            {
+              "type": "heading",
+              "text": "Effect of the Internet on disintermediation"
+            },
+            {
+              "type": "text",
+              "text": "The Internet lets producers sell directly to customers, so distributors and retailers can be removed. This lowers the price for the customer and can raise the producer’s profit."
+            },
+            {
+              "type": "text",
+              "text": "Example: in the lecture, a sweater costs $48.50 when it goes through a distributor and a retailer, but only $20.45 when the manufacturer sells it directly. Airlines that sell tickets on their own websites, without travel agents, are another example."
+            }
+          ]
+        },
+        {
+          "part": "d",
+          "marks": 8,
+          "topic": "Evaluating an IT investment",
+          "lessons": [
+            {
+              "lesson": 1,
+              "slides": "28, 29, 33–38"
+            },
+            {
+              "lesson": 3,
+              "slides": "59, 60"
+            },
+            {
+              "lesson": 4,
+              "slides": "27"
+            }
+          ],
+          "question": [
+            "You are the Chief Insurance Officer (CIO) at an insurance firm and a manager has proposed implementing expensive new project management software that would help increase the efficiency of the IT staff. The idea of improved efficiency sounds good, but is there any way you can evaluate her decision before purchasing the software? Be specific."
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "Yes. An IT investment does not guarantee good returns, so I would evaluate the proposal in these steps before buying."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "1. Link it to business value",
+                  "text": "Check whether the software supports a strategic objective, such as operational excellence, and leads to higher productivity, higher revenue or a better strategic position."
+                },
+                {
+                  "term": "2. Use value chain analysis",
+                  "text": "Find the activity the software would improve. IT work is a support activity, so ask how much it improves the primary activities, such as selling policies and handling claims."
+                },
+                {
+                  "term": "3. Measure the current situation",
+                  "text": "Record today’s figures, such as projects finished late, hours spent on project administration, and cost per project. Without these, an improvement cannot be proved."
+                },
+                {
+                  "term": "4. Compare total cost with benefits",
+                  "text": "Include licences, implementation, training, data transfer, maintenance and the cost of switching from the vendor later. Compare this with the value of the staff time saved."
+                },
+                {
+                  "term": "5. Check complementary assets",
+                  "text": "Ask whether the firm has management support, training, suitable processes and a culture that will use the software. Without these, returns will be low."
+                },
+                {
+                  "term": "6. Check the sociotechnical fit",
+                  "text": "Ask the IT staff whether it suits the way they work, and what must change in both the software and the work processes."
+                },
+                {
+                  "term": "7. Run a pilot",
+                  "text": "Test it with one team for a fixed time, compare the results with the figures from step 3, and look at other products too."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Decision: buy the software only if the pilot shows a measurable improvement that is worth more than the total cost."
+            }
+          ],
+          "caution": "The lecture notes don’t name one method for this question. This answer combines the lecture ideas with normal cost and benefit checks, so ask your lecturer which model they expect."
+        },
+        {
+          "part": "e",
+          "marks": 5,
+          "topic": "Business processes",
+          "lessons": [
+            {
+              "lesson": 2,
+              "slides": "4–8"
+            }
+          ],
+          "question": [
+            "By providing suitable example, explain what are cross-functional business processes?"
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "A functional business process belongs to one area, such as hiring employees in human resources. A cross-functional business process goes across several functional areas, so those areas must coordinate closely to complete it."
+            },
+            {
+              "type": "heading",
+              "text": "Example: fulfilling a customer order"
+            },
+            {
+              "type": "table",
+              "head": [
+                "Function",
+                "Steps"
+              ],
+              "rows": [
+                [
+                  "Sales",
+                  "Generate the order and submit it"
+                ],
+                [
+                  "Accounting",
+                  "Check credit, approve credit and generate the invoice"
+                ],
+                [
+                  "Manufacturing and production",
+                  "Assemble the product and ship it"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Although it looks like one simple process, a delay in one function delays the whole order. Information systems help by passing information between the functions immediately, automating manual steps and allowing some steps to run in parallel."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

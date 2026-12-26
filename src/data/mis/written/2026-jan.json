@@ -1,0 +1,626 @@
+{
+  "case": [
+    {
+      "label": "Question 01, Part I",
+      "marks": 12,
+      "title": "DOC enterprise content management",
+      "text": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "term": "System",
+              "text": "DOC uses an enterprise content management (ECM) system. Its ContentWorX part can be synchronized with cloud services for sharing documents."
+            },
+            {
+              "term": "Remaining problem",
+              "text": "To share with more outsiders, DOC still needs identity management that can check who external users are."
+            },
+            {
+              "term": "Present situation",
+              "text": "Partners outside government need an account on the government network, like an employee. This is a security risk, so only key university researchers get one."
+            }
+          ]
+        }
+      ],
+      "source": "Management Information Systems: Managing the Digital Firm, 16th Edition, by K. C. Laudon and J. P. Laudon, Pearson Education, Chapter 10",
+      "note": "The first pages of this case study are missing from the paper. Only the last part is available.",
+      "parts": [
+        {
+          "part": "a",
+          "marks": 5,
+          "topic": "Knowledge management",
+          "lessons": [
+            {
+              "lesson": 6,
+              "slides": "8–11, 16–19, 38"
+            }
+          ],
+          "question": [
+            "Describe the knowledge management problem discussed in the above case study."
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "The case is about managing the DOC’s documents and other content as knowledge. The part of the case that we have shows this problem:"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Difficult external sharing",
+                  "text": "Outside partners need an account on the government network, just like an employee, to use the content."
+                },
+                {
+                  "term": "Security risk",
+                  "text": "Giving outsiders these accounts is risky, so it is done only for key university researchers. Other partners cannot use the knowledge."
+                },
+                {
+                  "term": "No identity management for outsiders",
+                  "text": "DOC still has to build an infrastructure to authenticate external users."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Points to look for in the missing pages"
+            },
+            {
+              "type": "text",
+              "text": "An organization usually needs enterprise content management because of these problems from the lecture. Use the ones that the full case mentions:"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Content is scattered",
+                  "text": "Documents, e-mails and reports are kept in many separate places."
+                },
+                {
+                  "term": "Content is hard to find",
+                  "text": "There is no common taxonomy, so documents are not tagged with categories for retrieval."
+                },
+                {
+                  "term": "Knowledge is not shared",
+                  "text": "Employees cannot reuse what others know, and they repeat work."
+                }
+              ]
+            }
+          ],
+          "caution": "This answer is incomplete. The first pages of this case study are missing from the 2026 paper, so check it against the full case text."
+        },
+        {
+          "part": "b",
+          "marks": 7,
+          "topic": "Knowledge management",
+          "lessons": [
+            {
+              "lesson": 6,
+              "slides": "9–12, 17–19"
+            }
+          ],
+          "question": [
+            "How did implementing enterprise content management solve the problem?",
+            "How did the new ECM system change the way the DOC worked?"
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "(i) How ECM solves the problem"
+            },
+            {
+              "type": "text",
+              "text": "An ECM system helps an organization capture, store, retrieve, distribute and preserve its documents and semi-structured knowledge. For DOC this means:"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "One unified repository",
+                  "text": "Content is kept and managed together, not in separate places."
+                },
+                {
+                  "term": "Tagging and search",
+                  "text": "Documents are classified with common categories, so staff can find them."
+                },
+                {
+                  "term": "Controlled sharing",
+                  "text": "Access can be managed, and ContentWorX can be synchronized with cloud document-sharing services."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "(ii) How the way of working changes"
+            },
+            {
+              "type": "table",
+              "head": [
+                "Without ECM",
+                "With ECM"
+              ],
+              "rows": [
+                [
+                  "Staff look for documents in many places",
+                  "Staff search one repository"
+                ],
+                [
+                  "Files are passed around, creating many copies",
+                  "People work from the same shared, managed document"
+                ],
+                [
+                  "Knowledge stays with one person or office",
+                  "Knowledge is available throughout the organization"
+                ],
+                [
+                  "Sharing with outsiders is difficult",
+                  "Cloud synchronization can support wider sharing, once identity management is ready"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "These changes follow the knowledge management value chain: acquire, store, disseminate and apply."
+            }
+          ],
+          "caution": "This answer is incomplete. The first pages of this case study are missing, so most points are based on what the lecture says about ECM systems. Add the details from the full case text."
+        }
+      ]
+    },
+    {
+      "label": "Question 02",
+      "marks": 25,
+      "title": "Starbucks",
+      "text": [
+        {
+          "type": "points",
+          "items": [
+            {
+              "term": "Company",
+              "text": "The world’s largest coffeehouse chain, based in Seattle and known for quality, service and innovation."
+            },
+            {
+              "term": "Supply and production",
+              "text": "It buys coffee beans straight from suppliers in Africa, Asia and Latin America. Its own centers roast and package them with patented methods that support premium prices."
+            },
+            {
+              "term": "Distribution and sales",
+              "text": "Its own and third-party logistics deliver the products, and most are sold in its stores."
+            },
+            {
+              "term": "Marketing and service",
+              "text": "It spends on quality and service more than on traditional advertising, and gives samples of new products. Stores offer free Wi-Fi, and customers can give feedback online."
+            },
+            {
+              "term": "Oracle MICROS POS",
+              "text": "Records what was bought, when, and how it was paid for."
+            },
+            {
+              "term": "Rewards and mobile app",
+              "text": "Over 30 million members earn Stars. The app lets them order ahead, pay and find stores."
+            },
+            {
+              "term": "Digital Flywheel",
+              "text": "Cloud AI that predicts what each customer may like and makes personal suggestions, using factors like time, weather and birthdays."
+            },
+            {
+              "term": "Atlas",
+              "text": "A location analytics tool that forecasts revenue and profit for possible new stores, using customer traffic, income, competitors and nearby stores."
+            },
+            {
+              "term": "Leadership",
+              "text": "Former CEOs such as Howard Schultz made sure Digital Flywheel and AI projects had funding and long-term attention."
+            },
+            {
+              "term": "Employees",
+              "text": "Flexible work, development programs, over 50,000 certified Coffee Masters, and paid university tuition."
+            },
+            {
+              "term": "Sustainability",
+              "text": "Reusable cups, 6,000 Greener Stores and renewable power for stores in the U.S.."
+            }
+          ]
+        }
+      ],
+      "source": "Adapted from Starbucks Official Website, Starbucks, www.starbucks.com, and ‘Starbucks Corporation’s Value Chain Analysis,’ Business Essay.com, https://business-essay.com/starbucks-corporations-value-chain-analysis/",
+      "parts": [
+        {
+          "part": "a",
+          "marks": 6,
+          "topic": "Complementary assets",
+          "lessons": [
+            {
+              "lesson": 1,
+              "slides": "33–38"
+            }
+          ],
+          "question": [
+            "Identify and analyze the complementary assets that Starbucks uses to maximize the returns from its investments in information systems. Use examples from the case to support your answer."
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "Complementary assets are assets required to derive value from a primary investment. Starbucks’ primary investments include the POS system, the mobile app, Digital Flywheel and Atlas. These assets help it get better returns from them."
+            },
+            {
+              "type": "heading",
+              "text": "Organizational assets"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Supportive culture",
+                  "text": "A supportive, flexible workplace makes employees more willing to use new systems and serve customers well."
+                },
+                {
+                  "term": "Efficient business processes",
+                  "text": "Order-ahead and digital payment are built into the store process, so the app really does reduce waiting time."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Managerial assets"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Senior management support",
+                  "text": "Leaders such as Howard Schultz prioritized Digital Flywheel and AI, so the projects had funding and long-term focus."
+                },
+                {
+                  "term": "Training",
+                  "text": "Development programs and over 50,000 certified Coffee Masters give Starbucks skilled staff who can combine good service with technology."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Social assets"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Internet and mobile infrastructure",
+                  "text": "The app, rewards program and cloud-based AI depend on customers having smartphones and Internet access."
+                },
+                {
+                  "term": "Technology firms",
+                  "text": "Starbucks uses systems from other companies, such as Oracle’s MICROS POS."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Analysis: the technology alone would not be enough. For example, Digital Flywheel gives value because leaders funded it, over 30 million rewards members supply data, and trained staff deliver the experience."
+            }
+          ]
+        },
+        {
+          "part": "b",
+          "marks": 9,
+          "topic": "Systems for management levels",
+          "lessons": [
+            {
+              "lesson": 2,
+              "slides": "18–35"
+            },
+            {
+              "lesson": 7,
+              "slides": "20, 22"
+            }
+          ],
+          "question": [
+            "Explain how Starbucks’ information systems support different levels of management, providing a brief description of each system and how it aids managerial activities."
+          ],
+          "answer": [
+            {
+              "type": "table",
+              "head": [
+                "Level",
+                "System",
+                "Description",
+                "How it helps managers"
+              ],
+              "rows": [
+                [
+                  "Operational",
+                  "Oracle MICROS POS (TPS)",
+                  "Records items purchased, time of sale and payment method",
+                  "Store managers see daily sales, restock items and plan staff for busy hours"
+                ],
+                [
+                  "Operational",
+                  "Starbucks Rewards and mobile app",
+                  "Records member purchases and takes orders and payments in advance",
+                  "Managers handle orders with less waiting and see what customers buy"
+                ],
+                [
+                  "Middle",
+                  "Digital Flywheel Program (DSS with predictive analytics)",
+                  "Cloud-based AI that predicts customer preferences using factors like time, weather and birthdays",
+                  "Marketing managers plan personal offers and promotions"
+                ],
+                [
+                  "Senior",
+                  "Atlas (location analytics, supports strategic decisions)",
+                  "Analyzes customer traffic, income, competitor locations and store proximity",
+                  "Senior managers forecast revenue and profit before choosing new store locations"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "How the systems work together"
+            },
+            {
+              "type": "text",
+              "text": "The POS system and the app collect transaction data. This data supplies the Rewards program and Digital Flywheel. Atlas adds external data, such as income and competitor locations, for long-term expansion decisions."
+            },
+            {
+              "type": "text",
+              "text": "The case does not name a separate MIS or executive dashboard. Regular sales reports made from POS data would fill the MIS role for middle managers."
+            }
+          ]
+        },
+        {
+          "part": "c",
+          "marks": 10,
+          "topic": "Porter’s value chain",
+          "lessons": [
+            {
+              "lesson": 3,
+              "slides": "50–55"
+            }
+          ],
+          "question": [
+            "Describe the primary activities in Porter’s Value Chain.",
+            "Provide examples of how Starbucks implements each activity based on the case above."
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "Primary activities are most directly related to the production and distribution of a firm’s products and services, which create value for the customer."
+            },
+            {
+              "type": "table",
+              "head": [
+                "Primary activity",
+                "(i) Description",
+                "(ii) Starbucks example"
+              ],
+              "rows": [
+                [
+                  "Inbound logistics",
+                  "Receiving, storing and disseminating inputs to the product",
+                  "Coffee beans are sourced directly from suppliers in Latin America, Africa and Asia, and transported to its manufacturing and distribution centers"
+                ],
+                [
+                  "Operations",
+                  "Transforming inputs into the final product",
+                  "Beans are roasted and packaged using patented methods that add value and allow premium prices"
+                ],
+                [
+                  "Outbound logistics",
+                  "Collecting, storing and physically distributing the product to buyers",
+                  "Finished items are distributed through company-owned and third-party logistics, mostly to Starbucks stores"
+                ],
+                [
+                  "Sales and marketing",
+                  "Giving buyers a means to purchase and encouraging them to do so",
+                  "In-store sampling for new products, the Rewards program and personal recommendations, with little traditional advertising"
+                ],
+                [
+                  "Service",
+                  "Enhancing or maintaining the value of the product",
+                  "High-quality customer service, free Wi-Fi, and online platforms for customer feedback"
+                ]
+              ]
+            },
+            {
+              "type": "text",
+              "text": "Together these activities create a unique experience, which lets Starbucks charge more than its competitors."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "essay": [
+    {
+      "label": "Question 01, Part II",
+      "marks": 18,
+      "parts": [
+        {
+          "part": "a",
+          "marks": 6,
+          "topic": "Customer relationship management",
+          "lessons": [
+            {
+              "lesson": 4,
+              "slides": "18, 20"
+            }
+          ],
+          "question": [
+            "Describe how Partner Relationship Management (PRM) and Employee Relationship Management (ERM) are related to Customer Relationship Management (CRM)."
+          ],
+          "answer": [
+            {
+              "type": "text",
+              "text": "CRM systems capture and integrate customer data from all over the organization and give a single view of each customer. More comprehensive CRM packages also include modules for PRM and ERM, because partners and employees are the people who serve the customer."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Partner relationship management (PRM)",
+                  "text": "Helps a company and its selling partners work together. It integrates lead generation, pricing, promotions, order configurations and availability, and has tools to assess partners’ performance. Example: a phone company shares sales leads and prices with its dealers."
+                },
+                {
+                  "term": "Employee relationship management (ERM)",
+                  "text": "Deals with the employee side of CRM. It covers setting objectives, employee performance management, performance-based compensation and employee training. Example: a call center uses customer satisfaction scores to train and reward its agents."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "How they are related"
+            },
+            {
+              "type": "text",
+              "text": "CRM focuses on the customer, PRM on the partners who sell to the customer, and ERM on the employees who deal with the customer. PRM and ERM use the same customer data and support the same goal: better service, higher sales and loyal customers."
+            }
+          ]
+        },
+        {
+          "part": "b",
+          "marks": 7,
+          "topic": "Location-based services",
+          "lessons": [
+            {
+              "lesson": 5,
+              "slides": "42, 43"
+            }
+          ],
+          "question": [
+            "Define location-based services and describe the main categories of these services.",
+            "Which of the categories do you feel has the most potential in terms of e-commerce revenues, and why?"
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "(i) Definition and categories"
+            },
+            {
+              "type": "text",
+              "text": "Location-based services are mobile services that use the location of the user’s device, based on GPS map services, to provide useful information or offers."
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Geosocial services",
+                  "text": "Tell you where your friends are, such as sharing your location with friends in an app."
+                },
+                {
+                  "term": "Geo-advertising services",
+                  "text": "Tell you where the nearest shops are and show offers from businesses nearby."
+                },
+                {
+                  "term": "Geoinformation services",
+                  "text": "Tell you about the place you are in, such as the price of a house you are passing."
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "(ii) Most potential: geo-advertising"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Businesses pay for it",
+                  "text": "Shops and restaurants pay to reach customers, and advertising is the most widely used revenue model in e-commerce."
+                },
+                {
+                  "term": "Good timing",
+                  "text": "The customer is already close to the shop, so an offer is more likely to lead to a sale."
+                },
+                {
+                  "term": "Large market",
+                  "text": "The lecture says 74% of smartphone owners use location-based services."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "text": "The other two mostly attract users and earn less directly. They can support geo-advertising by keeping people in the app. Companies must still ask permission and protect privacy, or users will turn off their location."
+            }
+          ]
+        },
+        {
+          "part": "c",
+          "marks": 5,
+          "topic": "Balanced scorecard",
+          "lessons": [
+            {
+              "lesson": 7,
+              "slides": "26–28"
+            },
+            {
+              "lesson": 2,
+              "slides": "32, 33"
+            }
+          ],
+          "question": [
+            "Describe the balanced scorecard model and its role in ESS."
+          ],
+          "answer": [
+            {
+              "type": "heading",
+              "text": "The model"
+            },
+            {
+              "type": "text",
+              "text": "The balanced scorecard turns a firm’s strategy and objectives into measures on four dimensions. Key performance indicators (KPIs) show how well the firm is doing on each one."
+            },
+            {
+              "type": "table",
+              "head": [
+                "Dimension",
+                "Example KPIs"
+              ],
+              "rows": [
+                [
+                  "Financial",
+                  "Cash flow, return on investment"
+                ],
+                [
+                  "Business process",
+                  "Process execution time, equipment downtime"
+                ],
+                [
+                  "Customer",
+                  "Customer satisfaction, customer retention"
+                ],
+                [
+                  "Learning and growth",
+                  "Employee turnover, internal promotions"
+                ]
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Its role in ESS"
+            },
+            {
+              "type": "points",
+              "items": [
+                {
+                  "term": "Focus",
+                  "text": "It helps executives focus on the most important performance information."
+                },
+                {
+                  "term": "Complete view",
+                  "text": "It shows more than financial results, so problems with customers, processes or staff can be seen early."
+                },
+                {
+                  "term": "Dashboards",
+                  "text": "The ESS shows the KPIs on a digital dashboard, using internal data from enterprise applications and external data."
+                },
+                {
+                  "term": "Action",
+                  "text": "Executives can compare KPIs with targets and look into areas that are below target."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
