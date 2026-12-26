@@ -1,23 +1,34 @@
 import { Link } from 'react-router'
-import PageHeader from '../components/PageHeader.jsx'
+import Doodles from '../components/Doodles.jsx'
 import { lessons } from '../data/mis/lessons.js'
 
 function Home() {
   return (
     <>
-      <PageHeader title="Modules">Choose a module to start practising.</PageHeader>
-      <div className="cards">
-        <Link to="/mis" className="card module-card">
-          <span className="module-code">MIS</span>
-          <span className="card-text">Management Information Systems</span>
-          <span className="module-lessons">
-            {lessons.map(({ number }) => (
-              <span className="lesson-dot" data-lesson={number} key={number} aria-hidden="true" />
-            ))}
-            {lessons.length} lessons
-          </span>
+      <section className="hero">
+        <Doodles />
+        <h1>Practise today, walk into your exam ready</h1>
+        <p>Answer past paper MCQs and see the correct answers straight away.</p>
+        <Link to="/mis" className="button">
+          Start with MIS
         </Link>
-      </div>
+      </section>
+
+      <section>
+        <h2>Modules</h2>
+        <div className="cards">
+          <Link to="/mis" className="card module-card">
+            <span className="module-code">MIS</span>
+            <span className="card-text">Management Information Systems</span>
+            <span className="module-lessons">
+              {lessons.map(({ number }) => (
+                <span className="lesson-dot" data-lesson={number} key={number} aria-hidden="true" />
+              ))}
+              {lessons.length} lessons
+            </span>
+          </Link>
+        </div>
+      </section>
     </>
   )
 }
