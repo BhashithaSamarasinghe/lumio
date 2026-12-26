@@ -7,6 +7,8 @@ import McqYears from './pages/McqYears.jsx'
 import ModuleHome from './pages/ModuleHome.jsx'
 import NotFound from './pages/NotFound.jsx'
 import PastPapers from './pages/PastPapers.jsx'
+import PracticeQuiz from './pages/PracticeQuiz.jsx'
+import PracticeQuizzes from './pages/PracticeQuizzes.jsx'
 
 function App() {
   const { pathname } = useLocation()
@@ -30,6 +32,8 @@ function App() {
           <Route path="/mis/past-papers" element={<PastPapers />} />
           <Route path="/mis/past-papers/mcq" element={<McqYears />} />
           <Route path="/mis/past-papers/mcq/:paperId" element={<McqPaper />} />
+          <Route path="/mis/practice-quiz" element={<PracticeQuizzes />} />
+          <Route path="/mis/practice-quiz/:quizId" element={<PracticeQuiz />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

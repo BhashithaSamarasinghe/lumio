@@ -1,0 +1,512 @@
+[
+  {
+    "number": 1,
+    "text": [
+      "Which one of the following is an ORGANIZATIONAL complementary asset?"
+    ],
+    "options": [
+      "Technology standards",
+      "Decentralized authority",
+      "Training programs to enhance management decision skills",
+      "Incentives for management innovation"
+    ],
+    "answer": 1,
+    "lesson": 1,
+    "slide": 35,
+    "reason": "Decentralized authority is an organizational asset. Incentives and management training are managerial assets, and technology standards are a social asset.",
+    "uncertain": false
+  },
+  {
+    "number": 2,
+    "text": [
+      "Which one of the following is a STRUCTURED decision?"
+    ],
+    "options": [
+      "Designing a marketing plan",
+      "Deciding to enter a new market",
+      "Determining overtime eligibility",
+      "Deciding the long-term goals of the firm"
+    ],
+    "answer": 2,
+    "lesson": 7,
+    "slide": 6,
+    "reason": "Overtime eligibility follows a definite procedure. Entering markets and long-term goals are unstructured, and a marketing plan is semistructured.",
+    "uncertain": false
+  },
+  {
+    "number": 3,
+    "text": [
+      "A credit card company analyzes its data to find one small group of highly profitable customers, and then designs its marketing only for that group. Which competitive strategy is this?"
+    ],
+    "options": [
+      "Product differentiation",
+      "Mass customization",
+      "Low-cost leadership",
+      "Focus on market niche"
+    ],
+    "answer": 3,
+    "lesson": 3,
+    "slide": 46,
+    "reason": "Focusing on a single market segment by using finely tuned sales and marketing data is the market niche strategy.",
+    "uncertain": false
+  },
+  {
+    "number": 4,
+    "text": [
+      "A sales report is accurate and complete, but it reaches the manager two weeks after the decision was made. Which information quality dimension is missing?"
+    ],
+    "options": [
+      "Validity",
+      "Consistency",
+      "Integrity",
+      "Timeliness"
+    ],
+    "answer": 3,
+    "lesson": 7,
+    "slide": 12,
+    "reason": "Timeliness asks whether data are available when they are needed.",
+    "uncertain": false
+  },
+  {
+    "number": 5,
+    "text": [
+      "A hotel chain’s system records each guest’s preferred room temperature and prepares the room before the guest returns. Which strategic business objective does this mainly support?"
+    ],
+    "options": [
+      "Customer and supplier intimacy",
+      "New products, services, and business models",
+      "Operational excellence",
+      "Survival"
+    ],
+    "answer": 0,
+    "lesson": 1,
+    "slide": 18,
+    "reason": "Tracking preferences to serve customers well, so that they return, is customer intimacy.",
+    "uncertain": false
+  },
+  {
+    "number": 6,
+    "text": [
+      "Which one of the following is the best example of a cross-functional business process?"
+    ],
+    "options": [
+      "Fulfilling a customer order",
+      "Checking a product for quality",
+      "Evaluating employees’ job performance",
+      "Paying creditors"
+    ],
+    "answer": 0,
+    "lesson": 2,
+    "slide": 6,
+    "reason": "Fulfilling an order needs sales, accounting, and manufacturing and production to work together. The others belong to a single functional area.",
+    "uncertain": false
+  },
+  {
+    "number": 7,
+    "text": [
+      "A company installs a system that lets one manager monitor many employees, so fewer supervisors are needed. Which cost does this mainly reduce?"
+    ],
+    "options": [
+      "Transaction cost",
+      "Agency cost",
+      "Search cost",
+      "Menu cost"
+    ],
+    "answer": 1,
+    "lesson": 3,
+    "slide": 29,
+    "reason": "Agency costs come from supervising and managing employees. Information technology can reduce them.",
+    "uncertain": false
+  },
+  {
+    "number": 8,
+    "text": [
+      "Which one of the following is a task of a supply chain EXECUTION system?"
+    ],
+    "options": [
+      "Identifying the transportation mode to use",
+      "Preparing demand plans for products",
+      "Managing the flow of products through warehouses",
+      "Establishing inventory levels for products"
+    ],
+    "answer": 2,
+    "lesson": 4,
+    "slide": 12,
+    "reason": "Execution systems manage the flow of products through distribution centers and warehouses. The other tasks belong to supply chain planning systems.",
+    "uncertain": false
+  },
+  {
+    "number": 9,
+    "text": [
+      "A university system calculates GPAs. When lecturers notice an unusual result, they go back and correct the marks that were entered wrongly. Which function of an information system does this describe?"
+    ],
+    "options": [
+      "Feedback",
+      "Output",
+      "Input",
+      "Processing"
+    ],
+    "answer": 0,
+    "lesson": 1,
+    "slide": 13,
+    "reason": "Feedback is output returned to people in the organization to help them evaluate or correct the input stage.",
+    "uncertain": false
+  },
+  {
+    "number": 10,
+    "text": [
+      "A manager repeatedly changes the price, demand and cost values in a model to see the range of possible profits. What is this called?"
+    ],
+    "options": [
+      "Sensitivity analysis",
+      "Balanced scorecard",
+      "Production reporting",
+      "Drill down"
+    ],
+    "answer": 0,
+    "lesson": 7,
+    "slide": 25,
+    "reason": "Sensitivity analysis asks what-if questions repeatedly to predict a range of outcomes when one or more variables change.",
+    "uncertain": false
+  },
+  {
+    "number": 11,
+    "text": [
+      "Which one of the following is an example of semi-structured knowledge?"
+    ],
+    "options": [
+      "Formal rules",
+      "Reports",
+      "E-mails",
+      "An employee’s personal experience"
+    ],
+    "answer": 2,
+    "lesson": 6,
+    "slide": 16,
+    "reason": "E-mails and videos are semi-structured. Reports and formal rules are structured, and personal experience is unstructured, tacit knowledge.",
+    "uncertain": false
+  },
+  {
+    "number": 12,
+    "text": [
+      "A garment factory orders sewing machine parts through its supplier’s website. Which type of e-commerce is this?"
+    ],
+    "options": [
+      "Social commerce",
+      "Consumer-to-consumer (C2C)",
+      "Business-to-business (B2B)",
+      "Business-to-consumer (B2C)"
+    ],
+    "answer": 2,
+    "lesson": 5,
+    "slide": 20,
+    "reason": "B2B e-commerce is the sale of goods and services among businesses.",
+    "uncertain": false
+  },
+  {
+    "number": 13,
+    "text": [
+      "In a hospital, highly skilled doctors have a lot of autonomy, department heads are powerful, and central authority is weak. Which organizational structure does this describe?"
+    ],
+    "options": [
+      "Machine bureaucracy",
+      "Professional bureaucracy",
+      "Adhocracy",
+      "Divisionalized bureaucracy"
+    ],
+    "answer": 1,
+    "lesson": 3,
+    "slide": 20,
+    "reason": "A professional bureaucracy depends on the expertise of professionals and has weak centralized authority. Hospitals and universities are examples.",
+    "uncertain": false
+  },
+  {
+    "number": 14,
+    "text": [
+      "A mobile app shows which of your friends are currently in a nearby cafe. What type of location-based service is this?"
+    ],
+    "options": [
+      "Geoinformation service",
+      "Social sign-on service",
+      "Geosocial service",
+      "Geo-advertising service"
+    ],
+    "answer": 2,
+    "lesson": 5,
+    "slide": 43,
+    "reason": "Geosocial services tell you where your friends are. Geo-advertising shows nearby shops, and geoinformation gives details such as house prices.",
+    "uncertain": false
+  },
+  {
+    "number": 15,
+    "text": [
+      "An engineer searches a company directory to find a colleague who is an expert in bridge design. Which type of system supports this?"
+    ],
+    "options": [
+      "Enterprise content management system",
+      "Knowledge network system",
+      "Learning management system",
+      "Transaction processing system"
+    ],
+    "answer": 1,
+    "lesson": 6,
+    "slide": 20,
+    "reason": "Knowledge network systems provide an online directory of corporate experts in well-defined knowledge domains.",
+    "uncertain": false
+  },
+  {
+    "number": 16,
+    "text": [
+      "A shipping company manager wants to find out which vessel should be assigned to a delivery, and at what rate, to maximize profit. Which type of system is most suitable?"
+    ],
+    "options": [
+      "Management information system (MIS)",
+      "Executive support system (ESS)",
+      "Decision support system (DSS)",
+      "Transaction processing system (TPS)"
+    ],
+    "answer": 2,
+    "lesson": 2,
+    "slide": 31,
+    "reason": "This is the voyage-estimating example of a model-driven DSS, which uses analytical models for non-routine decisions.",
+    "uncertain": false
+  },
+  {
+    "number": 17,
+    "text": [
+      "A bank’s customers can pay bills and check their balances online at 2 a.m., when every branch is closed. Which advantage of a digital firm does this show?"
+    ],
+    "options": [
+      "Vertical integration",
+      "Space shifting",
+      "Disintermediation",
+      "Time shifting"
+    ],
+    "answer": 3,
+    "lesson": 1,
+    "slide": 9,
+    "reason": "Time shifting means customers can get the service at any time. Space shifting is about getting it from any place.",
+    "uncertain": false
+  },
+  {
+    "number": 18,
+    "text": [
+      "Which one of the following statements about transaction processing systems (TPS) is correct?"
+    ],
+    "options": [
+      "They depend mostly on data from outside the firm",
+      "They are major producers of information for other systems",
+      "They answer unique and rapidly changing problems",
+      "They mainly support the decisions of senior management"
+    ],
+    "answer": 1,
+    "lesson": 2,
+    "slide": 22,
+    "reason": "TPS record daily transactions and supply data to MIS, DSS and other business functions.",
+    "uncertain": false
+  },
+  {
+    "number": 19,
+    "text": [
+      "An airline website sells nearly the same seat to students and to business travellers at different prices. What is this called?"
+    ],
+    "options": [
+      "Price transparency",
+      "Cost transparency",
+      "Delayed gratification",
+      "Price discrimination"
+    ],
+    "answer": 3,
+    "lesson": 5,
+    "slide": 14,
+    "reason": "Price discrimination is selling the same, or nearly the same, goods to different targeted groups at different prices.",
+    "uncertain": false
+  },
+  {
+    "number": 20,
+    "text": [
+      "A furniture company introduces a system that schedules delivery vehicles and tracks finished goods leaving its warehouse. Which primary activity of the value chain does this support?"
+    ],
+    "options": [
+      "Inbound logistics",
+      "Operations",
+      "Outbound logistics",
+      "Service"
+    ],
+    "answer": 2,
+    "lesson": 3,
+    "slide": 54,
+    "reason": "Outbound logistics covers storing finished goods and physically distributing them to buyers.",
+    "uncertain": false
+  },
+  {
+    "number": 21,
+    "text": [
+      "Team members in Colombo and London edit a shared wiki whenever it suits their own office hours. Where does this fit in the time/space collaboration matrix?"
+    ],
+    "options": [
+      "Same time, different place",
+      "Different time, different place",
+      "Different time, same place",
+      "Same time, same place"
+    ],
+    "answer": 1,
+    "lesson": 2,
+    "slide": 50,
+    "reason": "Wikis support asynchronous (different time) and remote (different place) communication and coordination.",
+    "uncertain": false
+  },
+  {
+    "number": 22,
+    "text": [
+      "A manager has already identified three possible suppliers and now selects the best one. Which stage of decision making is this?"
+    ],
+    "options": [
+      "Implementation",
+      "Design",
+      "Intelligence",
+      "Choice"
+    ],
+    "answer": 3,
+    "lesson": 7,
+    "slide": 7,
+    "reason": "Choice means choosing among solution alternatives. Identifying the possible suppliers was the design stage.",
+    "uncertain": false
+  },
+  {
+    "number": 23,
+    "text": [
+      "According to transaction cost theory, what can a firm do when information technology lowers its market transaction costs?"
+    ],
+    "options": [
+      "Shrink in size by outsourcing more work",
+      "Grow in size by buying its suppliers",
+      "Add more levels of management",
+      "Hire more employees to do the same work"
+    ],
+    "answer": 0,
+    "lesson": 3,
+    "slide": 26,
+    "reason": "When it is cheaper to buy from the market, a firm can outsource work instead of hiring employees, so it can become smaller.",
+    "uncertain": false
+  },
+  {
+    "number": 24,
+    "text": [
+      "Which one of the following is an example of a knowledge work system?"
+    ],
+    "options": [
+      "Accounts receivable system",
+      "Order processing system",
+      "Payroll system",
+      "Computer-aided design (CAD)"
+    ],
+    "answer": 3,
+    "lesson": 6,
+    "slide": 27,
+    "reason": "CAD helps knowledge workers create new designs. The other three are transaction processing systems.",
+    "uncertain": false
+  },
+  {
+    "number": 25,
+    "text": [
+      "An online auction site takes a small percentage from the seller each time an item is sold. Which revenue model does it use?"
+    ],
+    "options": [
+      "Transaction fee",
+      "Advertising",
+      "Subscription",
+      "Affiliate"
+    ],
+    "answer": 0,
+    "lesson": 5,
+    "slide": 36,
+    "reason": "In the transaction fee model, a company receives a fee for enabling or executing a transaction. eBay is an example.",
+    "uncertain": false
+  },
+  {
+    "number": 26,
+    "text": [
+      "A telecom company finds that more customers stop using its services every month. Which measure shows this problem?"
+    ],
+    "options": [
+      "Customer lifetime value",
+      "Safety stock",
+      "Market segmentation",
+      "Churn rate"
+    ],
+    "answer": 3,
+    "lesson": 4,
+    "slide": 26,
+    "reason": "The churn rate shows the customers who stop using or purchasing from a company.",
+    "uncertain": false
+  },
+  {
+    "number": 27,
+    "text": [
+      "An expert system starts with the information entered by the user and searches its rules until it reaches a conclusion. What is this strategy called?"
+    ],
+    "options": [
+      "Forward chaining",
+      "Data mining",
+      "Case-based reasoning",
+      "Backward chaining"
+    ],
+    "answer": 0,
+    "lesson": 6,
+    "slide": 32,
+    "reason": "Forward chaining begins with information entered by the user. Backward chaining begins with a hypothesis.",
+    "uncertain": false
+  },
+  {
+    "number": 28,
+    "text": [
+      "A call center system shows agents the customer’s details and past requests while they are answering a call. What type of system is this?"
+    ],
+    "options": [
+      "Supply chain planning system",
+      "Operational CRM",
+      "Partner relationship management",
+      "Analytical CRM"
+    ],
+    "answer": 1,
+    "lesson": 4,
+    "slide": 24,
+    "reason": "Operational CRM includes customer-facing applications such as call center and customer service support.",
+    "uncertain": false
+  },
+  {
+    "number": 29,
+    "text": [
+      "Which one of the following is true about traditional markets compared with digital markets?"
+    ],
+    "options": [
+      "Search costs are lower",
+      "Menu costs are higher",
+      "Disintermediation is more likely",
+      "Network effects are stronger"
+    ],
+    "answer": 1,
+    "lesson": 5,
+    "slide": 17,
+    "reason": "Changing prices costs more in traditional markets. They also have higher search costs, weaker network effects and less disintermediation.",
+    "uncertain": false
+  },
+  {
+    "number": 30,
+    "text": [
+      "When sales staff enter an order, the finance and production departments can see it immediately. Which feature of an enterprise system makes this possible?"
+    ],
+    "options": [
+      "A common central database",
+      "A separate database for each department",
+      "A customer data warehouse",
+      "A document management system"
+    ],
+    "answer": 0,
+    "lesson": 4,
+    "slide": 4,
+    "reason": "Enterprise systems use integrated software modules and a common central database, so information entered in one process is available to the others.",
+    "uncertain": false
+  }
+]

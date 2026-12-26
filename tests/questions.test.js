@@ -2,15 +2,19 @@ import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
 
-const folder = new URL('../src/data/mis/past-papers/', import.meta.url)
-const files = readdirSync(folder).filter((name) => name.endsWith('.json'))
+const dataFolder = new URL('../src/data/mis/', import.meta.url)
+const files = ['past-papers', 'practice-quizzes'].flatMap((folder) => {
+  const names = readdirSync(new URL(`${folder}/`, dataFolder)).filter((name) => name.endsWith('.json'))
 
-test('there are past papers to check', () => {
-  assert.ok(files.length > 0)
+  test(`${folder}: there are question files to check`, () => {
+    assert.ok(names.length > 0)
+  })
+
+  return names.map((name) => `${folder}/${name}`)
 })
 
 for (const file of files) {
-  const questions = JSON.parse(readFileSync(new URL(file, folder), 'utf8'))
+  const questions = JSON.parse(readFileSync(new URL(file, dataFolder), 'utf8'))
 
   test(`${file}: questions are numbered in order from 1`, () => {
     assert.ok(questions.length > 0)

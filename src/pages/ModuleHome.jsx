@@ -10,8 +10,8 @@ function ModuleHome() {
         <SectionCard to="/mis/past-papers" title="Past papers">
           Answer questions from previous exams, year by year.
         </SectionCard>
-        <SectionCard title="Practice quiz" status="Coming soon">
-          Extra questions to test yourself.
+        <SectionCard to="/mis/practice-quiz" title="Practice quiz">
+          New sample questions to test yourself.
         </SectionCard>
       </div>
 

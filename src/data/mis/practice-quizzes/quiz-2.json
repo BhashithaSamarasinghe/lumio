@@ -1,0 +1,512 @@
+[
+  {
+    "number": 1,
+    "text": [
+      "Two firms in the same industry spend the same amount on information technology, but one gains much higher productivity. What is the best explanation?"
+    ],
+    "options": [
+      "It centralized all of its decision making",
+      "It bought its hardware from a larger vendor",
+      "It also invested in complementary assets",
+      "It kept its old business processes unchanged"
+    ],
+    "answer": 2,
+    "lesson": 1,
+    "slide": 33,
+    "reason": "Returns vary because of factors such as adopting the right business model and investing in complementary assets.",
+    "uncertain": false
+  },
+  {
+    "number": 2,
+    "text": [
+      "For a shoe manufacturer, which one of the following belongs to the UPSTREAM supply chain?"
+    ],
+    "options": [
+      "The companies that supply its rubber supplier",
+      "The distributors that store its finished shoes",
+      "The retailers that sell its shoes",
+      "The customers who buy its shoes"
+    ],
+    "answer": 0,
+    "lesson": 4,
+    "slide": 8,
+    "reason": "The upstream supply chain includes the firm’s suppliers and the suppliers’ suppliers. The others are downstream.",
+    "uncertain": false
+  },
+  {
+    "number": 3,
+    "text": [
+      "A firm ignores its falling sales and avoids major changes until another company threatens to take it over. What does this describe?"
+    ],
+    "options": [
+      "Organizational inertia",
+      "Management filters",
+      "Information asymmetry",
+      "High-velocity decision making"
+    ],
+    "answer": 0,
+    "lesson": 7,
+    "slide": 13,
+    "reason": "Because of inertia, firms resist major change and ignore poor performance until they are threatened by outside takeovers.",
+    "uncertain": false
+  },
+  {
+    "number": 4,
+    "text": [
+      "A phone company uses the ratings of thousands of customers, instead of a small group of experts, to decide how to improve its design. Which idea does this show?"
+    ],
+    "options": [
+      "Disintermediation",
+      "Social sign-on",
+      "The wisdom of crowds",
+      "Information asymmetry"
+    ],
+    "answer": 2,
+    "lesson": 5,
+    "slide": 41,
+    "reason": "The wisdom of crowds is the idea that large numbers of people can make better decisions than one person or a small committee of experts.",
+    "uncertain": false
+  },
+  {
+    "number": 5,
+    "text": [
+      "A fashion brand owns no factories. It uses networks to work with other companies that make and ship its clothes. Which strategy is this?"
+    ],
+    "options": [
+      "Vertical integration",
+      "Virtual company strategy",
+      "Low-cost leadership",
+      "Focus on market niche"
+    ],
+    "answer": 1,
+    "lesson": 3,
+    "slide": 68,
+    "reason": "A virtual company uses networks to create and distribute products with other companies, without owning factories or machines.",
+    "uncertain": false
+  },
+  {
+    "number": 6,
+    "text": [
+      "A hospital buys an advanced system, but the staff avoid it because it does not fit the way they work. What does the sociotechnical perspective suggest?"
+    ],
+    "options": [
+      "Adjust only the technology",
+      "Adjust only the organization",
+      "Adjust both the technology and the organization",
+      "Replace the system with more powerful hardware"
+    ],
+    "answer": 2,
+    "lesson": 1,
+    "slide": 38,
+    "reason": "Performance is optimized when the technology and the organization mutually adjust to each other until they fit.",
+    "uncertain": false
+  },
+  {
+    "number": 7,
+    "text": [
+      "Which one of the following is a SUPPORT activity in Porter’s value chain?"
+    ],
+    "options": [
+      "Service",
+      "Operations",
+      "Procurement",
+      "Marketing and sales"
+    ],
+    "answer": 2,
+    "lesson": 3,
+    "slide": 56,
+    "reason": "Support activities are firm infrastructure, human resources, technology and procurement. The other three are primary activities.",
+    "uncertain": false
+  },
+  {
+    "number": 8,
+    "text": [
+      "Which one of the following is a challenge of implementing knowledge management systems?"
+    ],
+    "options": [
+      "Search engines return too little information",
+      "Employees may fear sharing their knowledge",
+      "Repositories can store only structured documents",
+      "Knowledge loses value as more people share it"
+    ],
+    "answer": 1,
+    "lesson": 6,
+    "slide": 38,
+    "reason": "Many employees are not rewarded for contributing and fear sharing knowledge. Search engines actually return too much information, and shared knowledge gains value.",
+    "uncertain": false
+  },
+  {
+    "number": 9,
+    "text": [
+      "Which one of the following does social business require?"
+    ],
+    "options": [
+      "Use of internal networks only",
+      "Information transparency",
+      "A single enterprise software vendor",
+      "Approval of every message by executives"
+    ],
+    "answer": 1,
+    "lesson": 2,
+    "slide": 44,
+    "reason": "Social business needs information transparency, so that people can exchange information without executives having to intervene.",
+    "uncertain": false
+  },
+  {
+    "number": 10,
+    "text": [
+      "Which one of the following groups are CASUAL users of business intelligence?"
+    ],
+    "options": [
+      "Senior managers",
+      "IT developers",
+      "Super users",
+      "Analytical modelers"
+    ],
+    "answer": 0,
+    "lesson": 7,
+    "slide": 24,
+    "reason": "Senior managers are consumers of business intelligence output. The other three are power users, who produce reports and models.",
+    "uncertain": false
+  },
+  {
+    "number": 11,
+    "text": [
+      "A website processes hotel bookings that customers would normally make in person or by phone, saving them time and money. Which business model is this?"
+    ],
+    "options": [
+      "Community provider",
+      "E-tailer",
+      "Transaction broker",
+      "Content provider"
+    ],
+    "answer": 2,
+    "lesson": 5,
+    "slide": 26,
+    "reason": "Transaction brokers process transactions normally handled in person, by phone or by mail. Booking.com is an example.",
+    "uncertain": false
+  },
+  {
+    "number": 12,
+    "text": [
+      "A company builds what it has learned about customers into its business processes and decision support systems. Which stage of the knowledge management value chain is this?"
+    ],
+    "options": [
+      "Knowledge application",
+      "Knowledge storage",
+      "Knowledge acquisition",
+      "Knowledge dissemination"
+    ],
+    "answer": 0,
+    "lesson": 6,
+    "slide": 12,
+    "reason": "In the application stage, new knowledge becomes part of business processes, key systems and management decisions.",
+    "uncertain": false
+  },
+  {
+    "number": 13,
+    "text": [
+      "Which one of the following is information rather than raw data?"
+    ],
+    "options": [
+      "The item number printed on one invoice",
+      "The time at which one employee started work",
+      "Total monthly sales of each product by region",
+      "The price scanned for one item at a checkout"
+    ],
+    "answer": 2,
+    "lesson": 1,
+    "slide": 12,
+    "reason": "Information is data shaped into a meaningful form. The other three are single raw facts.",
+    "uncertain": false
+  },
+  {
+    "number": 14,
+    "text": [
+      "A video website improves its recommendations by recognizing patterns in what people watch, without being explicitly programmed to do so. Which intelligent technique is this?"
+    ],
+    "options": [
+      "Expert system",
+      "Case-based reasoning",
+      "Backward chaining",
+      "Machine learning"
+    ],
+    "answer": 3,
+    "lesson": 6,
+    "slide": 36,
+    "reason": "Machine learning improves performance by recognizing patterns, without explicit programming. Netflix recommendations are an example.",
+    "uncertain": false
+  },
+  {
+    "number": 15,
+    "text": [
+      "A manager decides how to divide a limited budget among five departments. Which of Mintzberg’s managerial roles is this?"
+    ],
+    "options": [
+      "Spokesperson",
+      "Resource allocator",
+      "Figurehead",
+      "Liaison"
+    ],
+    "answer": 1,
+    "lesson": 7,
+    "slide": 10,
+    "reason": "Dividing resources is the resource allocator role, which is one of the decisional roles.",
+    "uncertain": false
+  },
+  {
+    "number": 16,
+    "text": [
+      "A new law requires banks to keep electronic records of all their transactions, so a bank installs a system to do this. Which strategic business objective does this meet?"
+    ],
+    "options": [
+      "New products, services, and business models",
+      "Competitive advantage",
+      "Customer and supplier intimacy",
+      "Survival"
+    ],
+    "answer": 3,
+    "lesson": 1,
+    "slide": 21,
+    "reason": "Systems needed to meet government record-keeping regulations are a necessity of doing business, which is the survival objective.",
+    "uncertain": false
+  },
+  {
+    "number": 17,
+    "text": [
+      "Many people now make calls with messaging apps instead of traditional telephone services. Which competitive force do the telephone companies face here?"
+    ],
+    "options": [
+      "Substitute products and services",
+      "Traditional competitors",
+      "Bargaining power of customers",
+      "Bargaining power of suppliers"
+    ],
+    "answer": 0,
+    "lesson": 3,
+    "slide": 41,
+    "reason": "Messaging apps meet the same need in a different way. WhatsApp replacing traditional telephone service is an example of a substitute.",
+    "uncertain": false
+  },
+  {
+    "number": 18,
+    "text": [
+      "A website is the starting point for many users. It offers web search, news and other services, and charges advertisers to place ads. Which business model is this?"
+    ],
+    "options": [
+      "E-tailer",
+      "Market creator",
+      "Transaction broker",
+      "Portal"
+    ],
+    "answer": 3,
+    "lesson": 5,
+    "slide": 22,
+    "reason": "A portal is an initial point of entry to the web with search tools and other content. It earns money mainly from advertisers.",
+    "uncertain": false
+  },
+  {
+    "number": 19,
+    "text": [
+      "A manager sees a low national sales total, and clicks on it to see sales by province and then by store. Which business intelligence function is this?"
+    ],
+    "options": [
+      "Forecasting",
+      "Production reporting",
+      "Parameterized reporting",
+      "Drill down"
+    ],
+    "answer": 3,
+    "lesson": 7,
+    "slide": 18,
+    "reason": "Drill down lets users move from a high-level summary to a more detailed view.",
+    "uncertain": false
+  },
+  {
+    "number": 20,
+    "text": [
+      "After adopting an ERP system, a company finds that moving to another software vendor would be extremely expensive. Which enterprise application challenge is this?"
+    ],
+    "options": [
+      "The bullwhip effect",
+      "Switching costs",
+      "Data cleansing",
+      "Organizational learning"
+    ],
+    "answer": 1,
+    "lesson": 4,
+    "slide": 27,
+    "reason": "Switching costs and dependence on software vendors are known challenges of enterprise applications.",
+    "uncertain": false
+  },
+  {
+    "number": 21,
+    "text": [
+      "A customer uses a live chat window on a store’s website to ask technical questions before buying. Which feature of e-commerce does this show?"
+    ],
+    "options": [
+      "Ubiquity",
+      "Global reach",
+      "Universal standards",
+      "Interactivity"
+    ],
+    "answer": 3,
+    "lesson": 5,
+    "slide": 10,
+    "reason": "Interactivity means the technology works through interaction with the user. A chat window is the example given in the slides.",
+    "uncertain": false
+  },
+  {
+    "number": 22,
+    "text": [
+      "Which system gives senior managers a real-time view of the firm’s performance on a digital dashboard, using both internal and external data?"
+    ],
+    "options": [
+      "Transaction processing system (TPS)",
+      "Management information system (MIS)",
+      "Decision support system (DSS)",
+      "Executive support system (ESS)"
+    ],
+    "answer": 3,
+    "lesson": 2,
+    "slide": 33,
+    "reason": "ESS incorporate external data and information from MIS and DSS, and present it to senior managers on digital dashboards.",
+    "uncertain": false
+  },
+  {
+    "number": 23,
+    "text": [
+      "A computer company starts building a laptop only after a customer orders it online. Which supply chain model does it use?"
+    ],
+    "options": [
+      "Pull-based model",
+      "Upstream supply chain",
+      "Push-based model",
+      "Sequential supply chain"
+    ],
+    "answer": 0,
+    "lesson": 4,
+    "slide": 15,
+    "reason": "In a pull-based (demand-driven) model, the customer’s order triggers production.",
+    "uncertain": false
+  },
+  {
+    "number": 24,
+    "text": [
+      "An advertising agency needs to classify, store and manage thousands of photographs, videos and audio files. Which system is most suitable?"
+    ],
+    "options": [
+      "Expert system",
+      "Digital asset management system",
+      "Knowledge network system",
+      "Learning management system"
+    ],
+    "answer": 1,
+    "lesson": 6,
+    "slide": 19,
+    "reason": "Digital asset management systems are specialized content management systems for photographs, graphics, video and audio.",
+    "uncertain": false
+  },
+  {
+    "number": 25,
+    "text": [
+      "A company monitors comments about its products on social networks and uses them to manage its customer relationships. What is this called?"
+    ],
+    "options": [
+      "Sales force automation",
+      "Social CRM",
+      "Supply chain management",
+      "Employee relationship management"
+    ],
+    "answer": 1,
+    "lesson": 4,
+    "slide": 29,
+    "reason": "Social CRM adds social networking technologies to CRM, including monitoring and analyzing social media activity.",
+    "uncertain": false
+  },
+  {
+    "number": 26,
+    "text": [
+      "How does information technology usually change a traditional hierarchical organization?"
+    ],
+    "options": [
+      "It adds more levels of management",
+      "It narrows each manager’s span of control",
+      "It increases agency costs",
+      "It pushes decision making to lower levels"
+    ],
+    "answer": 3,
+    "lesson": 3,
+    "slide": 31,
+    "reason": "Information technology flattens organizations. It moves decision rights to lower levels and widens the span of control.",
+    "uncertain": false
+  },
+  {
+    "number": 27,
+    "text": [
+      "Which one of the following systems mainly serves SENIOR management?"
+    ],
+    "options": [
+      "Profit planning",
+      "Order processing",
+      "Budgeting",
+      "Accounts receivable"
+    ],
+    "answer": 0,
+    "lesson": 2,
+    "slide": 14,
+    "reason": "Profit planning plans long-term profits. Budgeting serves middle management, while accounts receivable and order processing serve operational management.",
+    "uncertain": false
+  },
+  {
+    "number": 28,
+    "text": [
+      "A blogger adds links to an online store and earns a percentage of any sales that come from those links. Which revenue model is this?"
+    ],
+    "options": [
+      "Subscription",
+      "Affiliate",
+      "Free/freemium",
+      "Transaction fee"
+    ],
+    "answer": 1,
+    "lesson": 5,
+    "slide": 37,
+    "reason": "Affiliate websites send visitors to other sites in return for a referral fee or a percentage of the resulting sales.",
+    "uncertain": false
+  },
+  {
+    "number": 29,
+    "text": [
+      "Every month, a sales manager receives a standard report that compares actual sales with planned sales for each region. Which type of system produces this report?"
+    ],
+    "options": [
+      "Management information system (MIS)",
+      "Transaction processing system (TPS)",
+      "Knowledge work system (KWS)",
+      "Decision support system (DSS)"
+    ],
+    "answer": 0,
+    "lesson": 2,
+    "slide": 26,
+    "reason": "MIS give middle managers regular, predefined reports based on data from TPS.",
+    "uncertain": false
+  },
+  {
+    "number": 30,
+    "text": [
+      "A company creates a mobile platform that thousands of smaller firms use to build and sell their apps. What is this company called in a business ecosystem?"
+    ],
+    "options": [
+      "Fast follower",
+      "Niche firm",
+      "Keystone firm",
+      "Virtual company"
+    ],
+    "answer": 2,
+    "lesson": 3,
+    "slide": 70,
+    "reason": "Keystone firms dominate the ecosystem and create the platform. The smaller firms that rely on the platform are niche firms.",
+    "uncertain": false
+  }
+]
