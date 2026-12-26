@@ -1,0 +1,516 @@
+[
+  {
+    "number": 1,
+    "text": [
+      "What is the dimension of information systems that is mentioned in the scenario?"
+    ],
+    "options": [
+      "Organizational dimension",
+      "Technology dimension",
+      "Information systems dimension",
+      "Management dimension"
+    ],
+    "answer": 3,
+    "lesson": 1,
+    "slide": 26,
+    "reason": "The scenario describes managers deciding to use a system to respond to a business challenge, which is the management dimension.",
+    "uncertain": true,
+    "scenario": {
+      "title": "Questions 1 to 3 are based on this scenario",
+      "text": "A company has been studying its demand behavior since last six months and aims to have a prediction about upcoming months. Thereby, the management of the company is intending to implement an information system that occupies this demand pattern as an input and then to provide forecasts as output."
+    }
+  },
+  {
+    "number": 2,
+    "text": [
+      "If this organization implements an information system for the prediction purpose, which one of the following is correct?"
+    ],
+    "options": [
+      "Can be categorized as a system for functional perspective",
+      "Serves the middle level management",
+      "Provides routine decision but not predefined",
+      "Perform daily routine transactions"
+    ],
+    "answer": 1,
+    "lesson": 2,
+    "slide": 28,
+    "reason": "Prediction is non-routine analysis, as in a decision support system, which serves middle management. Option (a) is close because sales forecasting also appears as a functional system.",
+    "uncertain": true
+  },
+  {
+    "number": 3,
+    "text": [
+      "What is the type of decision of implementing information system within the organization?"
+    ],
+    "options": [
+      "Structured",
+      "Unstructured",
+      "Routine",
+      "Semi-structured"
+    ],
+    "answer": 1,
+    "lesson": 7,
+    "slide": 4,
+    "reason": "Deciding to implement a new system is not routine and needs judgement and evaluation, so it is unstructured.",
+    "uncertain": true
+  },
+  {
+    "number": 4,
+    "text": [
+      "The COVID 19 pandemic led most of the organizations to perform in remote mode or hybrid mode. This changing nature of work is requesting a system for,"
+    ],
+    "options": [
+      "Functional perspective",
+      "Collaboration",
+      "Enterprise",
+      "Management"
+    ],
+    "answer": 1,
+    "lesson": 2,
+    "slide": 43,
+    "reason": "The changing nature of work is one of the reasons collaboration systems are growing in importance.",
+    "uncertain": false
+  },
+  {
+    "number": 5,
+    "text": [
+      "Which one of the following is WRONG regarding an organization?"
+    ],
+    "options": [
+      "Capital and labor are primary production factors",
+      "More stable than a formal group (group of friends)",
+      "It is a collection of rights, privileges, obligations, and responsibilities",
+      "Takes resources from inside the organization only"
+    ],
+    "answer": 3,
+    "lesson": 3,
+    "slide": 4,
+    "reason": "An organization takes its resources from the environment, not only from inside itself.",
+    "uncertain": false
+  },
+  {
+    "number": 6,
+    "text": [
+      "According to Michel Porter, the suppliers should have a high bargaining power. So, then the market becomes more competitive."
+    ],
+    "options": [
+      "The statement is correct according to the model.",
+      "The statement is incorrect because suppliers do not have bargaining power.",
+      "The statement is correct because suppliers determine market competition.",
+      "The statement is incorrect because the high supplier bargaining power will reduce the competitive advantage for the company."
+    ],
+    "answer": 3,
+    "lesson": 3,
+    "slide": 42,
+    "reason": "When suppliers have high bargaining power, the firm has less control over price, quality and delivery.",
+    "uncertain": false
+  },
+  {
+    "number": 7,
+    "text": [
+      "The distributor, retailer and customer are,"
+    ],
+    "options": [
+      "Include in downstream supply chain",
+      "Include in the intermediary level of the supply chain",
+      "Include in the upstream supply chain",
+      "Not a part of the supply chain"
+    ],
+    "answer": 0,
+    "lesson": 4,
+    "slide": 9,
+    "reason": "The distributor, retailer and customer are on the downstream side of the supply chain.",
+    "uncertain": false
+  },
+  {
+    "number": 8,
+    "text": [
+      "Because of the growing availability of social networks, especially social media platforms, the number of online businesses is increasing. They produce for the demand and therefore, know the exact amount of the products that is required by the customer, when should be the order processed etc. This is called,"
+    ],
+    "options": [
+      "Bullwhip effect",
+      "Push based supply chain",
+      "Just-in-time strategy",
+      "Information density"
+    ],
+    "answer": 2,
+    "lesson": 4,
+    "slide": 10,
+    "reason": "In a just-in-time strategy, items arrive exactly as they are needed.",
+    "uncertain": false
+  },
+  {
+    "number": 9,
+    "text": [
+      "A Customer Relationship Management System (CRM) addresses all the aspects of customers from,"
+    ],
+    "options": [
+      "Sales, manufacturing and marking perspective",
+      "Sales, accounting and business perspective",
+      "Sales, order and service perspective",
+      "Sales, marketing and service perspective"
+    ],
+    "answer": 3,
+    "lesson": 4,
+    "slide": 19,
+    "reason": "CRM systems cover customer service, sales and marketing.",
+    "uncertain": false
+  },
+  {
+    "number": 10,
+    "text": [
+      "Employee relationship management (ERM) is a type of,"
+    ],
+    "options": [
+      "Customer relationship management system (CRM)",
+      "Knowledge management system (KMS)",
+      "Supply chain management system (SCM)",
+      "Functional management system (FMS)"
+    ],
+    "answer": 0,
+    "lesson": 4,
+    "slide": 20,
+    "reason": "Employee relationship management (ERM) is a module of CRM software.",
+    "uncertain": false
+  },
+  {
+    "number": 11,
+    "text": [
+      "Which one of the following is NOT a reason for the difference of e-commerce compared to traditional commerce."
+    ],
+    "options": [
+      "Global reach",
+      "Information asymmetry",
+      "Ubiquity",
+      "Universal standards"
+    ],
+    "answer": 1,
+    "lesson": 5,
+    "slide": 5,
+    "reason": "Global reach, ubiquity and universal standards are features of e-commerce. Information asymmetry is something e-commerce reduces.",
+    "uncertain": false
+  },
+  {
+    "number": 12,
+    "text": [
+      "In traditional markets the search cost is high but in digital markets its almost none. Which of the following is incorrect?"
+    ],
+    "options": [
+      "The buyers have a high bargaining power in traditional markets",
+      "The buyers have a less bargaining power in traditional markets",
+      "The buyers have a high bargaining power in digital markets",
+      "The buyers have more options to switch in digital markets."
+    ],
+    "answer": 0,
+    "lesson": 5,
+    "slide": 17,
+    "reason": "High search costs and high information asymmetry give buyers less bargaining power in traditional markets.",
+    "uncertain": false
+  },
+  {
+    "number": 13,
+    "text": [
+      "Which one of the following is incorrect regarding Facebook?"
+    ],
+    "options": [
+      "At the time of launch, it was a disruptive technology",
+      "It is a community provider",
+      "It is a service provider",
+      "It supports every e-business model as a platform"
+    ],
+    "answer": 2,
+    "lesson": 5,
+    "slide": 29,
+    "reason": "The slides list Facebook as a community provider and a portal. Service provider examples are Gmail and Google Drive.",
+    "uncertain": true
+  },
+  {
+    "number": 14,
+    "text": [
+      "In e-bay there are millions of sellers and millions of buyers. In this sense, e-bay is an example for,"
+    ],
+    "options": [
+      "Content provider",
+      "Service provider",
+      "Market creator",
+      "Transaction of broker"
+    ],
+    "answer": 2,
+    "lesson": 5,
+    "slide": 27,
+    "reason": "eBay is a market creator: a digital place where buyers and sellers meet.",
+    "uncertain": false
+  },
+  {
+    "number": 15,
+    "text": [
+      "Which of the following is NOT a stage of decision-making process?"
+    ],
+    "options": [
+      "Design",
+      "Intelligence",
+      "Choice",
+      "Discussion"
+    ],
+    "answer": 3,
+    "lesson": 7,
+    "slide": 7,
+    "reason": "The four stages are intelligence, design, choice and implementation.",
+    "uncertain": false
+  },
+  {
+    "number": 16,
+    "text": [
+      "In business intelligence and analytics for decision-making, the delivery platforms can consist of,"
+    ],
+    "options": [
+      "ESS, DSS and MIS",
+      "Business strategy, process and OLAP",
+      "Database, Data warehouses and data marts",
+      "Stores, suppliers and mobile devices"
+    ],
+    "answer": 0,
+    "lesson": 7,
+    "slide": 16,
+    "reason": "The delivery platforms are MIS, DSS and ESS.",
+    "uncertain": false
+  },
+  {
+    "number": 17,
+    "text": [
+      "In balance score card matrix, firm’s strategic objectives are operationalized along with,"
+    ],
+    "options": [
+      "Financial, customers, contribution and business processes",
+      "Financial, customers, learning & growth and business processes",
+      "Financial, customers, learning & growth and business models",
+      "Accounting, customers, contribution and business processes"
+    ],
+    "answer": 1,
+    "lesson": 7,
+    "slide": 27,
+    "reason": "The four dimensions are financial, business process, customer, and learning and growth.",
+    "uncertain": false
+  },
+  {
+    "number": 18,
+    "text": [
+      "A company has knowledgeable workers, and each worker is expert in different aspects of business. For an example, the operation of one particular system would be on the hand of one exact employee. The type of knowledge here is,"
+    ],
+    "options": [
+      "Tacit knowledge",
+      "Implicit knowledge",
+      "Explicit knowledge",
+      "Documented knowledge"
+    ],
+    "answer": 0,
+    "lesson": 6,
+    "slide": 5,
+    "reason": "Knowledge that stays in one employee's mind and is not documented is tacit knowledge.",
+    "uncertain": false
+  },
+  {
+    "number": 19,
+    "text": [
+      "Which one of the following is NOT correct?"
+    ],
+    "options": [
+      "Knowledge is a firm asset but intangible",
+      "Knowledge has no location",
+      "Knowledge is sticky, situated and contextual",
+      "Knowledge is situational"
+    ],
+    "answer": 1,
+    "lesson": 6,
+    "slide": 6,
+    "reason": "The slides say knowledge does have a location.",
+    "uncertain": false
+  },
+  {
+    "number": 20,
+    "text": [
+      "A taxi company would be more beneficial if they implement,"
+    ],
+    "options": [
+      "Management Information Systems (MIS)",
+      "Intelligent techniques",
+      "Enterprise-wide knowledge management system",
+      "Expert systems"
+    ],
+    "answer": 1,
+    "lesson": 6,
+    "slide": 15,
+    "reason": "Intelligent techniques help find optimal solutions, such as the best routes. Expert systems (d) are one of these techniques, so that option is close.",
+    "uncertain": true
+  },
+  {
+    "number": 21,
+    "text": [
+      "The return from the information systems would be optimized if there are,"
+    ],
+    "options": [
+      "Complementary assets",
+      "Intangible assets",
+      "Tangible assets",
+      "Human resources"
+    ],
+    "answer": 0,
+    "lesson": 1,
+    "slide": 34,
+    "reason": "Firms that also invest in complementary assets receive superior returns.",
+    "uncertain": false
+  },
+  {
+    "number": 22,
+    "text": [
+      "Because they automate the flow of information across the organizational boundaries, the supply chain management system is considered to be,"
+    ],
+    "options": [
+      "Interorganizational system",
+      "Inter functional system",
+      "Knowledge sharing system",
+      "Collaboration system"
+    ],
+    "answer": 0,
+    "lesson": 4,
+    "slide": 8,
+    "reason": "Supply chain systems link the firm with suppliers and distributors, so they work across organizations.",
+    "uncertain": false
+  },
+  {
+    "number": 23,
+    "text": [
+      "In ABC company, the employees are given a web-based platform to upload their daily records, inquiries and so on. What is this web-based platform called?"
+    ],
+    "options": [
+      "An extranet",
+      "An intranet",
+      "A network",
+      "A database"
+    ],
+    "answer": 1,
+    "lesson": 2,
+    "slide": 40,
+    "reason": "A private web-based platform for a company's own employees is an intranet. An extranet is also open to outside partners.",
+    "uncertain": false
+  },
+  {
+    "number": 24,
+    "text": [
+      "Which one of the following is NOT stimulating the requirement of systems for collaboration?"
+    ],
+    "options": [
+      "Changing nature of work",
+      "Growth of professional work",
+      "Changing scope of the firm",
+      "Management decisions of a firm"
+    ],
+    "answer": 3,
+    "lesson": 2,
+    "slide": 43,
+    "reason": "Changing nature of work, growth of professional work and changing scope of the firm are all listed as reasons. Management decisions are not.",
+    "uncertain": false
+  },
+  {
+    "number": 25,
+    "text": [
+      "Organizational politics mediating the relationship between organization and information systems,"
+    ],
+    "options": [
+      "As it can manage the resistance to change",
+      "As it is an important characteristic of a firm",
+      "As it makes the use of information systems a mandate",
+      "As it decides the punishments"
+    ],
+    "answer": 0,
+    "lesson": 3,
+    "slide": 32,
+    "reason": "The slides link organizational politics with resistance to change when new systems are introduced. The wording of the options is unclear.",
+    "uncertain": true
+  },
+  {
+    "number": 26,
+    "text": [
+      "From the perspective of economic impact,"
+    ],
+    "options": [
+      "The agency problem creates the agency cost",
+      "The readily available symmetric information creates the transaction cost",
+      "Organizational hierarchy gets flatten",
+      "The organizational structure becomes expensive"
+    ],
+    "answer": 0,
+    "lesson": 3,
+    "slide": 29,
+    "reason": "Agency cost is one of the economic impacts. It arises because the interests of owners and employees do not always align.",
+    "uncertain": false
+  },
+  {
+    "number": 27,
+    "text": [
+      "Product differentiation, as a strategy to deal with competitive forces, offers mass customization. It refers to,"
+    ],
+    "options": [
+      "Differentiating the product from competitors",
+      "Produce products at different cost levels",
+      "Provide individually tailored products using same production resources",
+      "Use information systems to enhance customer intimacy"
+    ],
+    "answer": 2,
+    "lesson": 3,
+    "slide": 45,
+    "reason": "Mass customization offers individually tailored products using the same production resources as mass production.",
+    "uncertain": false
+  },
+  {
+    "number": 28,
+    "text": [
+      "What is the element of industry value chain is represented by the organizational/ business value chain?"
+    ],
+    "options": [
+      "Suppliers",
+      "Distributors",
+      "Customers",
+      "Firms"
+    ],
+    "answer": 3,
+    "lesson": 3,
+    "slide": 63,
+    "reason": "In the industry value chain, the business value chain represents the firm itself, between suppliers and customers.",
+    "uncertain": false
+  },
+  {
+    "number": 29,
+    "text": [
+      "Which of the following is incorrect in Mintzberg managerial roles."
+    ],
+    "options": [
+      "Managers are acting as figureheads for the organization, and it is the interpersonal role",
+      "Managers are acting as nerve centers, and it is informational role",
+      "Managers are acting as entrepreneurs, and it is decisional role",
+      "Managers are acting as resource allocators, and it is interpersonal role"
+    ],
+    "answer": 3,
+    "lesson": 7,
+    "slide": 10,
+    "reason": "Resource allocator is a decisional role, not an interpersonal role.",
+    "uncertain": false
+  },
+  {
+    "number": 30,
+    "text": [
+      "Bank of America can analyze 50 million of its customers at once, and this is called,"
+    ],
+    "options": [
+      "Big data analytics",
+      "Predictive analytics",
+      "Operational analytics",
+      "Parameterized reports"
+    ],
+    "answer": 0,
+    "lesson": 7,
+    "slide": 21,
+    "reason": "Analyzing a massive customer dataset at once is big data analytics.",
+    "uncertain": false
+  }
+]

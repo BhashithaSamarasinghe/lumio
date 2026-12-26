@@ -1,0 +1,683 @@
+[
+  {
+    "number": 1,
+    "text": [
+      "“The management team has decided to obtain new machinery to the firm and the employees were refusing such as they have not the skill to operate such machine. Then again as a solution, the management has decided to conduct a training and development program for the employees.”",
+      "Which one of the following is true regarding the above scenario?"
+    ],
+    "options": [
+      "Both decisions are structured",
+      "Both decisions are unstructured",
+      "The decision for purchasing machine is structured while the training program is unstructured decision",
+      "Both decisions are semi structured"
+    ],
+    "answer": 1,
+    "lesson": 7,
+    "slide": 4,
+    "reason": "Buying machinery and planning a training program are one-off decisions that need judgement and evaluation, which matches unstructured decisions.",
+    "uncertain": true
+  },
+  {
+    "number": 2,
+    "text": [
+      "If a firm is dedicated to discovering additional patterns, rules, and contexts, which dimension such company focused on?"
+    ],
+    "options": [
+      "Wisdom",
+      "Information",
+      "Data",
+      "Knowledge"
+    ],
+    "answer": 3,
+    "lesson": 6,
+    "slide": 4,
+    "reason": "Knowledge is reached when a firm uses resources to discover patterns, rules and contexts.",
+    "uncertain": false
+  },
+  {
+    "number": 3,
+    "text": [
+      "Which one of the following is NOT true?"
+    ],
+    "options": [
+      "Knowledge in not situational as it has conditional and contextual characteristics",
+      "The knowledge is regarded as an asset either because it utilizes organizational resources",
+      "The knowledge may be explicit or tactic",
+      "Knowledge has a location"
+    ],
+    "answer": 0,
+    "lesson": 6,
+    "slide": 6,
+    "reason": "Knowledge is situational: it is conditional and contextual. Statement (a) says it is not.",
+    "uncertain": false
+  },
+  {
+    "number": 4,
+    "text": [
+      "Alphabet Inc. uses videos, cartoon images, and attractive texts to visualize special holidays in a year. What is the key feature expressed there?"
+    ],
+    "options": [
+      "Ubiquity",
+      "Global reach",
+      "Richness",
+      "Interactivity"
+    ],
+    "answer": 2,
+    "lesson": 5,
+    "slide": 9,
+    "reason": "Richness means messages can combine video, audio, images and text.",
+    "uncertain": false
+  },
+  {
+    "number": 5,
+    "text": [
+      "Which one of the following clearly explains the difference between digital goods and traditional goods?"
+    ],
+    "options": [
+      "The marginal cost for digital goods is zero while the traditional good’s marginal cost is high.",
+      "The production cost is high for traditional goods compared to digital goods.",
+      "There is no inventory cost involved in traditional goods but in digital goods",
+      "Pricing of digital goods is depending on the per unit cost but in traditional goods it is variable"
+    ],
+    "answer": 0,
+    "lesson": 5,
+    "slide": 19,
+    "reason": "The marginal cost per unit is zero for digital goods and high for traditional goods.",
+    "uncertain": false
+  },
+  {
+    "number": 6,
+    "text": [
+      "According to the balanced scorecard framework, the strategic objectives of a firm are operationalized with four dimensions. Which one of the following is the measurement of those dimensions?"
+    ],
+    "options": [
+      "Scores assigned to those dimensions",
+      "Key performance indicators",
+      "Learning and growth",
+      "Customer satisfactory level"
+    ],
+    "answer": 1,
+    "lesson": 7,
+    "slide": 27,
+    "reason": "Each balanced scorecard dimension is measured using key performance indicators (KPIs).",
+    "uncertain": false
+  },
+  {
+    "number": 7,
+    "text": [
+      "Which one of the following is NOT an effect of information density?"
+    ],
+    "options": [
+      "Greater price transparency",
+      "Greater cost transparency",
+      "Price discrimination ability",
+      "Sending personalized message"
+    ],
+    "answer": 3,
+    "lesson": 5,
+    "slide": 11,
+    "reason": "Information density brings price transparency, cost transparency and price discrimination. Personalized messages come from personalization/customization.",
+    "uncertain": false
+  },
+  {
+    "number": 8,
+    "text": [
+      "Uber is an example for"
+    ],
+    "options": [
+      "Service provider",
+      "Community provider",
+      "Market creator",
+      "Transaction broker"
+    ],
+    "answer": 2,
+    "lesson": 5,
+    "slide": 27,
+    "reason": "Uber is listed as a market creator: a digital place where buyers and sellers meet.",
+    "uncertain": false
+  },
+  {
+    "number": 9,
+    "text": [
+      "Which one of the following is NOT a component of the value chain of knowledge management system?"
+    ],
+    "options": [
+      "Creation",
+      "Acquisition",
+      "Storage",
+      "Dissemination"
+    ],
+    "answer": 0,
+    "lesson": 6,
+    "slide": 8,
+    "reason": "The value chain stages are acquisition, storage, dissemination and application. Creation is not a separate stage.",
+    "uncertain": false
+  },
+  {
+    "number": 10,
+    "text": [
+      "Finance manager of Starbucks has identified that they have gone too many borrowings and now they are seeking for a remedy. The system suggested possible options based on the similar cases it has on its database. This is the process of,"
+    ],
+    "options": [
+      "Machine learning",
+      "Case base reasoning",
+      "Intelligent agents",
+      "Expert systems"
+    ],
+    "answer": 1,
+    "lesson": 6,
+    "slide": 34,
+    "reason": "Case-based reasoning searches for similar past cases and applies their solutions to the new one.",
+    "uncertain": false
+  },
+  {
+    "number": 11,
+    "text": [
+      "A survey team has collected data regarding the literacy of women in developing countries to decide whether to facilitate financial services to such country. It consists of several variables including income level, age, education level, number of family members, parent’s names etc. However, they have later identified that some of variables are irrelevant. Which quality dimension is violated here?"
+    ],
+    "options": [
+      "Validity",
+      "Accuracy",
+      "Consistency",
+      "Completeness"
+    ],
+    "answer": 0,
+    "lesson": 7,
+    "slide": 12,
+    "reason": "Irrelevant variables do not measure what the survey needs, so validity fits best. The slide defines validity only as values falling within defined ranges.",
+    "uncertain": true
+  },
+  {
+    "number": 12,
+    "text": [
+      "Web-based classes, live instructions, online forums are supported with:"
+    ],
+    "options": [
+      "Learning management system",
+      "Knowledge network system",
+      "Enterprise content management system",
+      "Knowledge work system"
+    ],
+    "answer": 0,
+    "lesson": 6,
+    "slide": 22,
+    "reason": "Learning management systems support web-based classes, online forums and live instruction.",
+    "uncertain": false
+  },
+  {
+    "number": 13,
+    "text": [
+      "Which one of the following is TRUE?"
+    ],
+    "options": [
+      "Though search engines result much information, knowledge structure or taxonomy is lack there",
+      "The result of insufficient validating mechanism is poor quality and high variability of content",
+      "“Siri” in Apple is an example for intelligent agent",
+      "All of the above"
+    ],
+    "answer": 3,
+    "lesson": 6,
+    "slide": 38,
+    "reason": "Slide 38 supports (a) and (b), and slide 37 gives Siri as an intelligent agent, so all are true.",
+    "uncertain": false
+  },
+  {
+    "number": 14,
+    "text": [
+      "An innovative team is intended to create a musical app which is alike iTunes, Spotify. What is the e-commerce business model applied there?"
+    ],
+    "options": [
+      "Content provider",
+      "Portal",
+      "Service provider",
+      "Community provider"
+    ],
+    "answer": 0,
+    "lesson": 5,
+    "slide": 24,
+    "reason": "Content providers distribute music, video and other content over the web. iTunes is an example.",
+    "uncertain": false
+  },
+  {
+    "number": 15,
+    "text": [
+      "The issue in Gmail in Google company of converting people from free loaders to paying customers is there in,"
+    ],
+    "options": [
+      "Sales revenue model",
+      "Subscription revenue model",
+      "Freemium revenue model",
+      "Transaction revenue model"
+    ],
+    "answer": 2,
+    "lesson": 5,
+    "slide": 35,
+    "reason": "Turning \"free loaders\" into paying customers is the known problem of the free/freemium model.",
+    "uncertain": false
+  },
+  {
+    "number": 16,
+    "text": [
+      "You have bought a new laptop and you are really satisfied with it. You have recommended it to your friends as well. This is a favorable outcome of,"
+    ],
+    "options": [
+      "Social e-commerce",
+      "Social network marketing",
+      "The wisdom of crowds",
+      "M-commerce"
+    ],
+    "answer": 1,
+    "lesson": 5,
+    "slide": 39,
+    "reason": "Social network marketing relies on people influencing what their friends buy. Social e-commerce is covered on the same slides, so option (a) is close.",
+    "uncertain": true
+  },
+  {
+    "number": 17,
+    "text": [
+      "Which one of the following is FALSE?"
+    ],
+    "options": [
+      "Around 30% of organizational business content is semi-structured or unstructured",
+      "Emails, videos are structured knowledge",
+      "Enterprise content management system occupies external information",
+      "All of the above"
+    ],
+    "answer": 3,
+    "lesson": 6,
+    "slide": 16,
+    "reason": "The slides say 80% (not 30%) is semi-structured or unstructured, and that e-mails and videos are semi-structured, so (a) and (b) are both false. Only (d) covers both, although slide 17 suggests (c) is true.",
+    "uncertain": true
+  },
+  {
+    "number": 18,
+    "text": [
+      "The research and development unit of City Bank (Pvt) Ltd. has always brought innovative ideas. They consult the others with the ways such innovations can be achieved. What is the system there?"
+    ],
+    "options": [
+      "Knowledge work systems",
+      "Knowledge network systems",
+      "Learning management system",
+      "Intelligent technique"
+    ],
+    "answer": 0,
+    "lesson": 6,
+    "slide": 24,
+    "reason": "Knowledge work systems help knowledge workers such as researchers create knowledge, and these workers also act as internal consultants.",
+    "uncertain": false
+  },
+  {
+    "number": 19,
+    "text": [
+      "Which of the following is NOT a requirement of business intelligence and analytics?"
+    ],
+    "options": [
+      "Analytic tools",
+      "Involved management",
+      "Strong database foundation",
+      "Parameterized reports"
+    ],
+    "answer": 3,
+    "lesson": 7,
+    "slide": 17,
+    "reason": "Business intelligence and analytics need a strong database foundation, analytic tools and an involved management team.",
+    "uncertain": false
+  },
+  {
+    "number": 20,
+    "text": [
+      "Mr. Sarath Perera works in a multinational company, and he is responsible for arranging seminars, webinars, telepresence etc. for the company. Which role does he perform?"
+    ],
+    "options": [
+      "Interpersonal",
+      "Decisional",
+      "Informational",
+      "Negotiator"
+    ],
+    "answer": 2,
+    "lesson": 7,
+    "slide": 11,
+    "reason": "Webinars and telepresence support the spokesperson role, which is an informational role.",
+    "uncertain": false
+  },
+  {
+    "number": 21,
+    "text": [
+      "The phrase which describes the importance of software design is?"
+    ],
+    "options": [
+      "Complexity",
+      "Quality",
+      "Efficiency",
+      "Accuracy"
+    ],
+    "answer": 1,
+    "lesson": null,
+    "slide": null,
+    "reason": "This is a software engineering question. Design is where quality is built into software.",
+    "uncertain": true
+  },
+  {
+    "number": 22,
+    "text": [
+      "An illustration of a ______ component of an information system would be a computer security protocol for logging in."
+    ],
+    "options": [
+      "Software",
+      "Procedure",
+      "Hardware",
+      "Data"
+    ],
+    "answer": 1,
+    "lesson": 1,
+    "slide": 11,
+    "reason": "A security protocol for logging in is a set of steps people follow, so it is a procedure (process) component.",
+    "uncertain": false
+  },
+  {
+    "number": 23,
+    "text": [
+      "What is the role of Document Image Processing (DIP) systems?"
+    ],
+    "options": [
+      "Conversion into digital format",
+      "Product management",
+      "Cash flow forecasting",
+      "Producing customer invoices"
+    ],
+    "answer": 0,
+    "lesson": 6,
+    "slide": 10,
+    "reason": "Document systems digitize, index and tag documents. Document image processing converts paper documents into digital format.",
+    "uncertain": false
+  },
+  {
+    "number": 24,
+    "text": [
+      "______ is a strategy to achieve software diversity."
+    ],
+    "options": [
+      "Explicit specification of different algorithms",
+      "Different programming languages",
+      "Different design methods and tools",
+      "All of the mentioned"
+    ],
+    "answer": 3,
+    "lesson": null,
+    "slide": null,
+    "reason": "This is a software engineering question. Different algorithms, languages and design methods are all ways to achieve software diversity.",
+    "uncertain": true
+  },
+  {
+    "number": 25,
+    "text": [
+      "Which of the following is true about ERP software?"
+    ],
+    "options": [
+      "Always adaptable to how the business works",
+      "Extensive skills available for development",
+      "Simplified support and maintenance through a supplier",
+      "Supplier costs kept low"
+    ],
+    "answer": 2,
+    "lesson": 4,
+    "slide": 27,
+    "reason": "With ERP, support and maintenance come through one supplier. The cost is high and the business must often adapt to the software.",
+    "uncertain": false
+  },
+  {
+    "number": 26,
+    "text": [
+      "Lower management levels as well as individuals and groups of business professionals, are increasingly developing and using executive class information distribution and decision support software tools attributed to the expansion of corporate intranets, extranets, and the web. Which of the following tool can now be used as an outcome of this remarkable expansion?"
+    ],
+    "options": [
+      "Business intelligence (BI)",
+      "Business Knowledge (BK)",
+      "Business Ideas (BI)",
+      "Business Intelligent (BI)"
+    ],
+    "answer": 0,
+    "lesson": 7,
+    "slide": 15,
+    "reason": "These data analysis and decision support tools are known as business intelligence (BI).",
+    "uncertain": false
+  },
+  {
+    "number": 27,
+    "text": [
+      "All of the following are utilized by the decision support systems, EXCEPT:"
+    ],
+    "options": [
+      "Analytical models",
+      "Specialized databases",
+      "Online transaction processing",
+      "A decision makers own insights and judgments"
+    ],
+    "answer": 2,
+    "lesson": 2,
+    "slide": 29,
+    "reason": "Decision support systems use models, databases and the manager's own judgement. Online transaction processing belongs to transaction processing systems.",
+    "uncertain": false
+  },
+  {
+    "number": 28,
+    "text": [
+      "Management information systems usually:"
+    ],
+    "options": [
+      "Serve managers interested in weekly, monthly, and yearly results, not day-to-day activities",
+      "Help managers make decisions that are unique, rapidly changing, and not easily specified in advance",
+      "Provide managers with a generalized computing and telecommunications capacity that can be applied to a changing array of problems",
+      "Perform and record the daily routine transactions necessary to the conduct of business"
+    ],
+    "answer": 0,
+    "lesson": 2,
+    "slide": 24,
+    "reason": "MIS give middle managers regular reports on performance. Option (b) describes DSS and option (d) describes TPS.",
+    "uncertain": false
+  },
+  {
+    "number": 29,
+    "text": [
+      "______ is the definition of objects in the database that leads directly to a standard approach for the creation of software reports."
+    ],
+    "options": [
+      "Data/data integration",
+      "Information sharing",
+      "Document standardization",
+      "Data integrity"
+    ],
+    "answer": 2,
+    "lesson": 4,
+    "slide": 27,
+    "reason": "The question describes a standard approach for producing reports, so standardization fits best. The lecture notes do not cover this definition.",
+    "uncertain": true
+  },
+  {
+    "number": 30,
+    "text": [
+      "One example of a market identification strategy is the use of data on demographics, markets, consumer behavior, and trends is a ______."
+    ],
+    "options": [
+      "Operational-level sales and marketing information system",
+      "Knowledge-level sales and marketing information system",
+      "Management-level sales and marketing information system",
+      "Strategic-level sales and marketing information system"
+    ],
+    "answer": 1,
+    "lesson": 2,
+    "slide": 10,
+    "reason": "Identifying markets from demographic and trend data is market analysis, which older editions of the Laudon textbook place at the knowledge level. This example is not in the lecture notes.",
+    "uncertain": true
+  },
+  {
+    "number": 31,
+    "text": [
+      "The text claims that store management decided to install touch-screen kiosks with links to online shopping in every store. This is an example of a ______ is an online shopping website."
+    ],
+    "options": [
+      "support business operations",
+      "support business decision making",
+      "support strategies for competitive advantage",
+      "support business process"
+    ],
+    "answer": 2,
+    "lesson": 1,
+    "slide": 20,
+    "reason": "Kiosks linked to online shopping give the store an edge over its competitors, so they support strategies for competitive advantage.",
+    "uncertain": true
+  },
+  {
+    "number": 32,
+    "text": [
+      "An applications portfolio analysis category where information system is of high current and high future significance to business performance is a ______."
+    ],
+    "options": [
+      "Strategic system",
+      "Support system",
+      "Operational system",
+      "None of the above"
+    ],
+    "answer": 0,
+    "lesson": 3,
+    "slide": 36,
+    "reason": "In applications portfolio analysis, a system with high current and high future importance is strategic. This model is not in the lecture notes.",
+    "uncertain": true
+  },
+  {
+    "number": 33,
+    "text": [
+      "The processing function in the information systems concept involves:"
+    ],
+    "options": [
+      "Capturing and assembling elements that enter the system to be processed",
+      "Transferring elements that have been produced by a transformation process to their ultimate destination",
+      "Monitoring and evaluating feedback to determine whether a system is moving toward the achievement of its goal",
+      "Transformation processes that convert input into output"
+    ],
+    "answer": 3,
+    "lesson": 1,
+    "slide": 13,
+    "reason": "Processing converts raw input into a meaningful form.",
+    "uncertain": false
+  },
+  {
+    "number": 34,
+    "text": [
+      "Which of the following claims about executive information systems (EIS) is FALSE?"
+    ],
+    "options": [
+      "Provide management with immediate and easy access to information about the firm's critical success factors.",
+      "Are most useful to managers at the operational level of management.",
+      "Provide information to support the intelligence stage of the decision-making process.",
+      "Are most helpful in supporting unstructured decision-making processes."
+    ],
+    "answer": 1,
+    "lesson": 2,
+    "slide": 32,
+    "reason": "Executive systems support senior management, not the operational level.",
+    "uncertain": false
+  },
+  {
+    "number": 35,
+    "text": [
+      "Which of the following offers solutions to inquiries in a very specialized problem domain, such as advising a certain digital camera model to a customer based on inquiries posed by the software and responses from the user on use, cost, and other decision-making inquiries?"
+    ],
+    "options": [
+      "Fuzzy logic system",
+      "ERP System",
+      "Expert system",
+      "Intelligent agent"
+    ],
+    "answer": 2,
+    "lesson": 6,
+    "slide": 29,
+    "reason": "Expert systems capture expertise in a very specific and limited domain.",
+    "uncertain": false
+  },
+  {
+    "number": 36,
+    "text": [
+      "For the purpose of managing a software system's configuration, ______ is the incorrect task to be performed."
+    ],
+    "options": [
+      "Version management",
+      "System management",
+      "Change management",
+      "Internship management"
+    ],
+    "answer": 3,
+    "lesson": null,
+    "slide": null,
+    "reason": "This is a software engineering question. Version, system and change management are configuration management tasks. Internship management is not.",
+    "uncertain": true
+  },
+  {
+    "number": 37,
+    "text": [
+      "Data mining is the process of identifying valid, new, potentially useful, and ultimately clear ______ from database."
+    ],
+    "options": [
+      "Account",
+      "Information",
+      "Decision",
+      "Strategies"
+    ],
+    "answer": 1,
+    "lesson": 6,
+    "slide": 28,
+    "reason": "Data mining discovers useful patterns and knowledge in data. Information is the closest option.",
+    "uncertain": true
+  },
+  {
+    "number": 38,
+    "text": [
+      "What disruptive technology is least likely to affect the transport industry?"
+    ],
+    "options": [
+      "A human colony on the Moon",
+      "A personal teleport technology",
+      "More efficient, cheap, and safe rocket engine",
+      "An autonomous piloting technology"
+    ],
+    "answer": 0,
+    "lesson": 3,
+    "slide": 9,
+    "reason": "A disruptive technology drastically changes an industry. A colony on the Moon is not a transport technology, while the other three are.",
+    "uncertain": false
+  },
+  {
+    "number": 39,
+    "text": [
+      "IT in supply chain decision support is concerned with:"
+    ],
+    "options": [
+      "collection, generation, and storage of vast data and tracking of the same through automated means",
+      "enabling managers to process and evaluate SCM-related decisions using different optimization techniques",
+      "cooperation and collaboration with suppliers, partners, etc. via the internet",
+      "measurement of the supply chain performance through data analysis tools"
+    ],
+    "answer": 1,
+    "lesson": 4,
+    "slide": 12,
+    "reason": "Supply chain planning systems help managers model the supply chain and optimize decisions.",
+    "uncertain": false
+  },
+  {
+    "number": 40,
+    "text": [
+      "Knowledge based system supports ______."
+    ],
+    "options": [
+      "Knowledge of creation",
+      "Knowledge of support",
+      "Knowledge of Dissemination",
+      "All of the above"
+    ],
+    "answer": 3,
+    "lesson": 6,
+    "slide": 8,
+    "reason": "Knowledge systems support the whole process of creating, storing, sharing and applying knowledge.",
+    "uncertain": true
+  }
+]
