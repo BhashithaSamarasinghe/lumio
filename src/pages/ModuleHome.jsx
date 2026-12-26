@@ -1,3 +1,4 @@
+import MarksSummary from '../components/MarksSummary.jsx'
 import PageHeader from '../components/PageHeader.jsx'
 import SectionCard from '../components/SectionCard.jsx'
 import { lessons } from '../data/mis/lessons.js'
@@ -33,6 +34,8 @@ function ModuleHome() {
           </li>
         </ul>
       </section>
+
+      <MarksSummary />
     </>
   )
 }
