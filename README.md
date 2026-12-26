@@ -23,7 +23,11 @@ Then open http://localhost:5173/lumio/
 | `npm run build` | Builds the site into `dist` |
 | `npm run preview` | Shows the built site locally |
 | `npm run lint` | Checks the code for problems |
+| `npm test` | Checks that every question is complete |
 
-## Deployment
+## CI/CD
 
-Every push to `main` builds the site and publishes it to GitHub Pages (see `.github/workflows/deploy.yml`).
+The pipeline is in `.github/workflows/ci-cd.yml`:
+
+1. **Check:** lints the code, runs the tests and builds the site. This runs for every push to `main` and every pull request.
+2. **Publish:** puts the site on GitHub Pages. This runs only for `main`, and only if the check passed.
