@@ -1,6 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
 import { useSearchParams } from 'react-router'
-import PageHeader from './PageHeader.jsx'
 import Pagination from './Pagination.jsx'
 import Question from './Question.jsx'
 
@@ -19,9 +18,8 @@ function countCorrect(questions, answers) {
   return questions.filter(({ number, answer }) => answers[number] === answer).length
 }
 
-// storageKey: where the browser keeps the progress. Give each quiz its own React key too.
-// children: a short note shown under the title
-function Quiz({ storageKey, title, trail, questions, children }) {
+// storageKey: where the browser keeps the progress. Give each set of questions its own React key too.
+function Quiz({ storageKey, questions }) {
   const [progress, setProgress] = useState(() => loadProgress(storageKey))
   const [searchParams, setSearchParams] = useSearchParams()
   const topRef = useRef(null)
@@ -44,6 +42,7 @@ function Quiz({ storageKey, title, trail, questions, children }) {
 
   const questionsOnPage = (number) => questions.slice((number - 1) * PAGE_SIZE, number * PAGE_SIZE)
   const pageQuestions = questionsOnPage(page)
+  const firstShown = (page - 1) * PAGE_SIZE + 1
   const submitted = submittedPages.includes(page)
   const answeredCount = pageQuestions.filter(({ number }) => answers[number] !== undefined).length
   const checkedQuestions = submittedPages.flatMap(questionsOnPage)
@@ -54,7 +53,11 @@ function Quiz({ storageKey, title, trail, questions, children }) {
   }
 
   function changePage(number) {
-    setSearchParams({ page: number })
+    setSearchParams((current) => {
+      const next = new URLSearchParams(current)
+      next.set('page', number)
+      return next
+    })
     goToTop()
   }
 
@@ -88,10 +91,10 @@ function Quiz({ storageKey, title, trail, questions, children }) {
 
   return (
     <div className="quiz" ref={topRef} tabIndex={-1}>
-      <PageHeader title={title} trail={trail}>
-        Questions {pageQuestions[0].number} to {pageQuestions.at(-1).number} of {questions.length}.{' '}
-        {children}
-      </PageHeader>
+      <p className="quiz-range">
+        Showing {firstShown} to {firstShown + pageQuestions.length - 1} of {questions.length}{' '}
+        questions
+      </p>
 
       {submitted && (
         <div className="score" role="status">

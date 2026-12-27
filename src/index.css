@@ -398,14 +398,17 @@ a.card:hover {
   color: var(--muted);
 }
 
-.year-buttons {
+.choice-buttons {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
   margin-block: 1rem;
 }
 
-.year-buttons button {
+.choice-buttons button {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
   min-height: 2.75rem;
   padding: 0.5rem 1.125rem;
   font: inherit;
@@ -417,11 +420,11 @@ a.card:hover {
   border-radius: 999px;
 }
 
-.year-buttons button:hover {
+.choice-buttons button:hover {
   border-color: var(--accent);
 }
 
-.year-buttons button[aria-pressed='true'] {
+.choice-buttons button[aria-pressed='true'] {
   color: var(--on-button);
   background: var(--button);
   border-color: var(--button);
@@ -472,6 +475,21 @@ a.card:hover {
 }
 
 /* Quiz */
+
+.lesson-filter > p,
+.quiz-range {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+/* Keeps every lesson colour visible on the gold button. */
+.choice-buttons [aria-pressed='true'] .lesson-dot {
+  outline: 2px solid var(--on-button);
+}
+
+.quiz-range {
+  margin-bottom: 1rem;
+}
 
 .quiz:focus {
   outline: none;

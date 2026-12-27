@@ -17,6 +17,7 @@
     "uncertain": true,
     "scenario": {
       "title": "Questions 1 to 3 are based on this scenario",
+      "lastQuestion": 3,
       "text": "A company has been studying its demand behavior since last six months and aims to have a prediction about upcoming months. Thereby, the management of the company is intending to implement an information system that occupies this demand pattern as an input and then to provide forecasts as output."
     }
   },

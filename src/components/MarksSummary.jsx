@@ -14,7 +14,7 @@ function MarksSummary() {
       <h2>Marks by lesson</h2>
       <p>How the marks were divided between the lessons in each past paper.</p>
 
-      <div className="year-buttons" role="group" aria-label="Year">
+      <div className="choice-buttons" role="group" aria-label="Year">
         {marksByPaper.map((paper) => (
           <button
             type="button"

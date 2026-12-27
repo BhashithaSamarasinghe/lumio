@@ -1,5 +1,8 @@
-import { useParams } from 'react-router'
+import { useParams, useSearchParams } from 'react-router'
+import LessonFilter from '../components/LessonFilter.jsx'
+import PageHeader from '../components/PageHeader.jsx'
 import Quiz from '../components/Quiz.jsx'
+import { filterByLessons, readLessons, writeLessons } from '../data/mis/lessonFilter.js'
 import { papers } from '../data/mis/papers.js'
 import NotFound from './NotFound.jsx'
 
@@ -12,20 +15,33 @@ const trail = [
 
 function McqPaper() {
   const { paperId } = useParams()
+  const [searchParams, setSearchParams] = useSearchParams()
   const paper = papers.find(({ id, questions }) => id === paperId && questions.length > 0)
 
   if (!paper) return <NotFound />
 
+  const lessons = readLessons(searchParams.get('lessons'), paper.questions)
+  // Each choice of lessons is its own attempt, with its own answers and score.
+  const paperKey = `lumio:mis:past-papers:${paper.id}`
+  const storageKey = lessons.length > 0 ? `${paperKey}:lessons-${writeLessons(lessons)}` : paperKey
+
+  // Changing the lessons also goes back to page 1.
+  function changeLessons(next) {
+    setSearchParams(next.length > 0 ? { lessons: writeLessons(next) } : {}, { replace: true })
+  }
+
   return (
-    <Quiz
-      key={paper.id}
-      storageKey={`lumio:mis:past-papers:${paper.id}`}
-      title={`${paper.month} ${paper.year} MCQs`}
-      trail={trail}
-      questions={paper.questions}
-    >
-      The paper has no official answers, so these were worked out from the lecture notes.
-    </Quiz>
+    <>
+      <PageHeader title={`${paper.month} ${paper.year} MCQs`} trail={trail}>
+        The paper has no official answers, so these were worked out from the lecture notes.
+      </PageHeader>
+      <LessonFilter questions={paper.questions} selected={lessons} onChange={changeLessons} />
+      <Quiz
+        key={storageKey}
+        storageKey={storageKey}
+        questions={filterByLessons(paper.questions, lessons)}
+      />
+    </>
   )
 }
 
