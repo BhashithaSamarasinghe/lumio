@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Link, Route, Routes, useLocation } from 'react-router'
+import Snow from './components/Snow.jsx'
 import ThemeToggle from './components/ThemeToggle.jsx'
 import Home from './pages/Home.jsx'
 import McqPaper from './pages/McqPaper.jsx'
@@ -25,7 +26,10 @@ function App() {
         <Link to="/" className="brand">
           Lumio
         </Link>
-        <ThemeToggle />
+        <div className="header-buttons">
+          <Snow />
+          <ThemeToggle />
+        </div>
       </header>
       <main>
         <Routes>

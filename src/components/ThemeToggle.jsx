@@ -23,7 +23,7 @@ function ThemeToggle() {
   }
 
   return (
-    <button type="button" className="theme-toggle" onClick={changeTheme}>
+    <button type="button" className="header-button" onClick={changeTheme}>
       <svg viewBox="0 0 24 24" aria-hidden="true">
         {nextTheme === 'light' ? (
           <>
