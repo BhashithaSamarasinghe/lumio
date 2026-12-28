@@ -1,10 +1,12 @@
 import { Link } from 'react-router'
 import Doodles from '../components/Doodles.jsx'
+import SideSketches from '../components/SideSketches.jsx'
 import { lessons } from '../data/mis/lessons.js'
 
 function Home() {
   return (
     <>
+      <SideSketches />
       <section className="hero">
         <Doodles />
         <h1>Practise today, walk into your exam ready</h1>
