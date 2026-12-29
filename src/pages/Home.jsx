@@ -29,6 +29,11 @@ function Home() {
               {lessons.length} lessons
             </span>
           </Link>
+          <Link to="/network-programming" className="card module-card">
+            <span className="module-code">NP</span>
+            <span className="card-text">Network Programming</span>
+            <span className="module-lessons">Coming soon</span>
+          </Link>
         </div>
       </section>
     </>
