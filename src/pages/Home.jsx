@@ -1,7 +1,22 @@
 import { Link } from 'react-router'
 import Doodles from '../components/Doodles.jsx'
 import SideSketches from '../components/SideSketches.jsx'
-import { lessons } from '../data/mis/lessons.js'
+import { semesters } from '../data/modules.js'
+
+function ModuleCard({ module: { code, title, path, lessons } }) {
+  return (
+    <Link to={path} className="card">
+      <span className="module-code">{code}</span>
+      <span className="card-text">{title}</span>
+      <span className="module-lessons">
+        {lessons?.map(({ number }) => (
+          <span className="lesson-dot" data-lesson={number} key={number} aria-hidden="true" />
+        ))}
+        {lessons ? `${lessons.length} lessons` : 'Coming soon'}
+      </span>
+    </Link>
+  )
+}
 
 function Home() {
   return (
@@ -18,23 +33,16 @@ function Home() {
 
       <section>
         <h2>Modules</h2>
-        <div className="cards">
-          <Link to="/mis" className="card module-card">
-            <span className="module-code">MIS</span>
-            <span className="card-text">Management Information Systems</span>
-            <span className="module-lessons">
-              {lessons.map(({ number }) => (
-                <span className="lesson-dot" data-lesson={number} key={number} aria-hidden="true" />
+        {semesters.map(({ name, modules }) => (
+          <section className="semester" key={name}>
+            <h3>{name}</h3>
+            <div className="cards">
+              {modules.map((module) => (
+                <ModuleCard module={module} key={module.code} />
               ))}
-              {lessons.length} lessons
-            </span>
-          </Link>
-          <Link to="/network-programming" className="card module-card">
-            <span className="module-code">NP</span>
-            <span className="card-text">Network Programming</span>
-            <span className="module-lessons">Coming soon</span>
-          </Link>
-        </div>
+            </div>
+          </section>
+        ))}
       </section>
     </>
   )

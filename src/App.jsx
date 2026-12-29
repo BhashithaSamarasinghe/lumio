@@ -2,11 +2,12 @@ import { useEffect } from 'react'
 import { Link, Route, Routes, useLocation } from 'react-router'
 import Snow from './components/Snow.jsx'
 import ThemeToggle from './components/ThemeToggle.jsx'
+import { emptyModules } from './data/modules.js'
+import EmptyModule from './pages/EmptyModule.jsx'
 import Home from './pages/Home.jsx'
 import McqPaper from './pages/McqPaper.jsx'
 import McqYears from './pages/McqYears.jsx'
 import ModuleHome from './pages/ModuleHome.jsx'
-import NetworkProgramming from './pages/NetworkProgramming.jsx'
 import NotFound from './pages/NotFound.jsx'
 import PastPapers from './pages/PastPapers.jsx'
 import PracticeQuiz from './pages/PracticeQuiz.jsx'
@@ -45,7 +46,9 @@ function App() {
           <Route path="/mis/past-papers/essay/:paperId" element={<WrittenPaper type="essay" />} />
           <Route path="/mis/practice-quiz" element={<PracticeQuizzes />} />
           <Route path="/mis/practice-quiz/:quizId" element={<PracticeQuiz />} />
-          <Route path="/network-programming" element={<NetworkProgramming />} />
+          {emptyModules.map(({ path, title }) => (
+            <Route path={path} element={<EmptyModule title={title} />} key={path} />
+          ))}
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

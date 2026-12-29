@@ -59,6 +59,8 @@
 }
 
 body {
+  position: relative;
+  min-height: 100vh;
   margin: 0;
 }
 
@@ -307,8 +309,7 @@ main {
   z-index: -1;
   display: none;
   width: calc((100% - 52rem) / 2);
-  height: 100vh;
-  min-height: 46rem;
+  height: 100%;
   overflow: hidden;
 }
 
@@ -340,8 +341,18 @@ main {
   }
 }
 
-h2 + .cards {
+.semester {
   margin-top: 1rem;
+}
+
+.semester + .semester {
+  margin-top: 2rem;
+}
+
+.semester h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.0625rem;
+  color: var(--muted);
 }
 
 /* Cards */
