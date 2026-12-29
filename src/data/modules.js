@@ -17,6 +17,7 @@ export const semesters = [
         title: 'Advanced Software Engineering',
         path: '/advanced-software-engineering',
       },
+      { code: 'BD', title: 'Big Data', path: '/big-data' },
     ],
   },
 ]
